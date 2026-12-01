@@ -2076,12 +2076,12 @@
 "ts": 1793408618.9056058
 },
 "APUS": {
-"industry": "Drug Manufacturers - Specialty & Generic",
-"market_cap": 7424860,
-"misses": 0,
-"sector": "Healthcare",
-"short_name": "Apimeds Pharmaceuticals US, Inc",
-"ts": 1790294676.0066805
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796119695.848191
 },
 "APXT": {
 "industry": "",
@@ -6938,12 +6938,12 @@
 "ts": 1793408655.673712
 },
 "COTY": {
-"industry": "Household & Personal Products",
-"market_cap": 2809389824,
-"misses": 0,
-"sector": "Consumer Defensive",
-"short_name": "Coty Inc.",
-"ts": 1792108248.1901243
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796119695.848191
 },
 "COUR": {
 "industry": "Education & Training Services",
@@ -12101,6 +12101,14 @@
 "short_name": "GoDaddy Inc.",
 "ts": 1793675137.320618
 },
+"GDHG": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796119695.848191
+},
 "GDOT": {
 "industry": "Credit Services",
 "market_cap": 672135808,
@@ -12932,6 +12940,14 @@
 "sector": "Financial Services",
 "short_name": "Goosehead Insurance, Inc.",
 "ts": 1794013503.4845285
+},
+"GSHR": {
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796119695.848191
 },
 "GSIT": {
 "industry": "Semiconductors",
@@ -27321,12 +27337,12 @@
 "ts": 1793675141.6744146
 },
 "TARA": {
-"industry": "Biotechnology",
-"market_cap": 197969872,
-"misses": 0,
-"sector": "Healthcare",
-"short_name": "Protara Therapeutics, Inc.",
-"ts": 1790294684.096688
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796119695.848191
 },
 "TARS": {
 "industry": "Biotechnology",
@@ -30488,12 +30504,12 @@
 "ts": 1793756191.7873244
 },
 "WENN": {
-"industry": "Shell Companies",
-"market_cap": 391320608,
-"misses": 0,
-"sector": "Financial Services",
-"short_name": "Wen Acquisition Corp",
-"ts": 1792108224.253387
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796119695.848191
 },
 "WERN": {
 "industry": "",
