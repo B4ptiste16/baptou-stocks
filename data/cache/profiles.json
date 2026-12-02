@@ -796,12 +796,12 @@
 "ts": 1795836489.2177076
 },
 "AGCC": {
-"industry": "Beverages - Wineries & Distilleries",
-"market_cap": 347266240,
-"misses": 0,
-"sector": "Consumer Defensive",
-"short_name": "Agencia Comercial Spirits Ltd",
-"ts": 1786400008.5747323
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
 },
 "AGCO": {
 "industry": "Farm & Heavy Construction Machinery",
@@ -2078,10 +2078,10 @@
 "APUS": {
 "industry": "",
 "market_cap": 0,
-"misses": 1,
+"misses": 3,
 "sector": "",
 "short_name": "",
-"ts": 1796119695.848191
+"ts": 1796230784.1411061
 },
 "APXT": {
 "industry": "",
@@ -6940,10 +6940,10 @@
 "COTY": {
 "industry": "",
 "market_cap": 0,
-"misses": 2,
+"misses": 3,
 "sector": "",
 "short_name": "",
-"ts": 1796119695.848191
+"ts": 1796230715.7971833
 },
 "COUR": {
 "industry": "Education & Training Services",
@@ -7198,6 +7198,14 @@
 "sector": "Consumer Cyclical",
 "short_name": "Carter's, Inc.",
 "ts": 1793756193.2217088
+},
+"CRIS": {
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
 },
 "CRK": {
 "industry": "Oil & Gas E&P",
@@ -9363,12 +9371,12 @@
 "ts": 1794013476.083342
 },
 "EGG": {
-"industry": "Consulting Services",
-"market_cap": 140026000,
-"misses": 0,
-"sector": "Industrials",
-"short_name": "Enigmatig Limited",
-"ts": 1790729222.3760748
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
 },
 "EGHA": {
 "industry": "Shell Companies",
@@ -10473,6 +10481,14 @@
 "sector": "Healthcare",
 "short_name": "EyePoint, Inc.",
 "ts": 1789430597.8199475
+},
+"EZGO": {
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
 },
 "EZPW": {
 "industry": "",
@@ -12104,10 +12120,10 @@
 "GDHG": {
 "industry": "",
 "market_cap": 0,
-"misses": 2,
+"misses": 3,
 "sector": "",
 "short_name": "",
-"ts": 1796119695.848191
+"ts": 1796230715.7971833
 },
 "GDOT": {
 "industry": "Credit Services",
@@ -12717,6 +12733,14 @@
 "short_name": "Gossamer Bio, Inc.",
 "ts": 1794282289.8772655
 },
+"GOVX": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
+},
 "GOW": {
 "industry": "",
 "market_cap": 0,
@@ -12944,10 +12968,10 @@
 "GSHR": {
 "industry": "",
 "market_cap": 0,
-"misses": 1,
+"misses": 2,
 "sector": "",
 "short_name": "",
-"ts": 1796119695.848191
+"ts": 1796230784.1411061
 },
 "GSIT": {
 "industry": "Semiconductors",
@@ -14717,6 +14741,14 @@
 "short_name": "Indivior Pharmaceuticals, Inc.",
 "ts": 1793675143.8747249
 },
+"INFQ": {
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
+},
 "INFU": {
 "industry": "Medical Devices",
 "market_cap": 261910912,
@@ -15446,12 +15478,12 @@
 "ts": 1793675143.5994675
 },
 "JEM": {
-"industry": "Apparel Retail",
-"market_cap": 2667776,
-"misses": 0,
-"sector": "Consumer Cyclical",
-"short_name": "707 Cayman Holdings Limited",
-"ts": 1789430600.6795702
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
 },
 "JENA": {
 "industry": "Shell Companies",
@@ -19831,6 +19863,14 @@
 "short_name": "Net Lease Office Properties",
 "ts": 1794620311.0482016
 },
+"NLST": {
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
+},
 "NLY": {
 "industry": "REIT - Mortgage",
 "market_cap": 14567585792,
@@ -23893,12 +23933,12 @@
 "ts": 1792456693.3896606
 },
 "RDCM": {
-"industry": "Telecom Services",
-"market_cap": 173409584,
-"misses": 0,
-"sector": "Communication Services",
-"short_name": "Radcom Ltd.",
-"ts": 1790381306.7814875
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
 },
 "RDDT": {
 "industry": "Internet Content & Information",
@@ -25317,12 +25357,12 @@
 "ts": 1792456693.390518
 },
 "SDOT": {
-"industry": "Farm Products",
-"market_cap": 18098060,
-"misses": 0,
-"sector": "Consumer Defensive",
-"short_name": "Sadot Group Inc.",
-"ts": 1789602503.769102
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
 },
 "SDRL": {
 "industry": "Oil & Gas Drilling",
@@ -25571,6 +25611,14 @@
 "sector": "Consumer Cyclical",
 "short_name": "Shake Shack, Inc.",
 "ts": 1793675146.116144
+},
+"SHAZ": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
 },
 "SHBI": {
 "industry": "Banks - Regional",
@@ -26156,12 +26204,12 @@
 "ts": 1794450377.246718
 },
 "SMX": {
-"industry": "Specialty Business Services",
-"market_cap": 4245571,
-"misses": 0,
-"sector": "Industrials",
-"short_name": "SMX (Security Matters) Public L",
-"ts": 1791251811.9877021
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
 },
 "SMXT": {
 "industry": "Solar",
@@ -27339,10 +27387,10 @@
 "TARA": {
 "industry": "",
 "market_cap": 0,
-"misses": 1,
+"misses": 2,
 "sector": "",
 "short_name": "",
-"ts": 1796119695.848191
+"ts": 1796230784.1411061
 },
 "TARS": {
 "industry": "Biotechnology",
@@ -29687,6 +29735,14 @@
 "short_name": "Venture Global, Inc.",
 "ts": 1793675135.508167
 },
+"VGAS": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796230784.1411061
+},
 "VGM": {
 "industry": "Asset Management",
 "market_cap": 504899648,
@@ -30506,10 +30562,10 @@
 "WENN": {
 "industry": "",
 "market_cap": 0,
-"misses": 1,
+"misses": 2,
 "sector": "",
 "short_name": "",
-"ts": 1796119695.848191
+"ts": 1796230784.1411061
 },
 "WERN": {
 "industry": "",
