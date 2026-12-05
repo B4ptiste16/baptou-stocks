@@ -2676,10 +2676,10 @@
 "ATMP": {
 "industry": "",
 "market_cap": 0,
-"misses": 2,
+"misses": 3,
 "sector": "",
 "short_name": "",
-"ts": 1796381253.2761276
+"ts": 1796439722.1237845
 },
 "ATMU": {
 "industry": "",
@@ -4213,6 +4213,14 @@
 "sector": "Consumer Cyclical",
 "short_name": "Bloomin' Brands, Inc.",
 "ts": 1794013502.2276711
+},
+"BLRK": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796439722.1237845
 },
 "BLSH": {
 "industry": "Software - Infrastructure",
@@ -9458,6 +9466,14 @@
 "short_name": "Encompass Health Corporation",
 "ts": 1793675139.4743185
 },
+"EHGO": {
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796439722.1237845
+},
 "EHI": {
 "industry": "Asset Management",
 "market_cap": 173314512,
@@ -11486,12 +11502,12 @@
 "ts": 1794013502.8324456
 },
 "FPH": {
-"industry": "Real Estate - Development",
-"market_cap": 656687104,
-"misses": 0,
-"sector": "Real Estate",
-"short_name": "Five Point Holdings, LLC",
-"ts": 1792541332.9582996
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796439722.1237845
 },
 "FPI": {
 "industry": "REIT - Specialty",
@@ -21366,6 +21382,14 @@
 "short_name": "",
 "ts": 1790988251.854799
 },
+"OPRA": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796439722.1237845
+},
 "OPRT": {
 "industry": "Credit Services",
 "market_cap": 454813952,
@@ -23990,12 +24014,12 @@
 "ts": 1793843007.0548384
 },
 "RDAG": {
-"industry": "Shell Companies",
-"market_cap": 391875008,
-"misses": 0,
-"sector": "Financial Services",
-"short_name": "Republic Digital Acquisition Co",
-"ts": 1792456693.3896606
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796439722.1237845
 },
 "RDCM": {
 "industry": "Telecom Services",
@@ -27315,12 +27339,12 @@
 "ts": 1793756187.5602503
 },
 "SXTC": {
-"industry": "Drug Manufacturers - Specialty & Generic",
-"market_cap": 3911397,
-"misses": 0,
-"sector": "Healthcare",
-"short_name": "China SXT Pharmaceuticals, Inc.",
-"ts": 1790903142.4721367
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796439722.1237845
 },
 "SXTP": {
 "industry": "Biotechnology",
@@ -29897,12 +29921,12 @@
 "ts": 1793408670.2839594
 },
 "VINP": {
-"industry": "Asset Management",
-"market_cap": 738576768,
-"misses": 0,
-"sector": "Financial Services",
-"short_name": "Vinci Compass Investments Ltd.",
-"ts": 1792541357.0389957
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796439722.1237845
 },
 "VIR": {
 "industry": "Biotechnology",
@@ -31710,6 +31734,14 @@
 "sector": "Healthcare",
 "short_name": "JIN MEDICAL INTERNATIONAL LTD.",
 "ts": 1786573081.9177206
+},
+"ZKP": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796439722.1237845
 },
 "ZM": {
 "industry": "Software - Application",
