@@ -2968,6 +2968,14 @@
 "short_name": "Avery Dennison Corporation",
 "ts": 1793675142.2578974
 },
+"AVZO": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796796165.7181888
+},
 "AWF": {
 "industry": "Asset Management",
 "market_cap": 829529536,
@@ -4217,10 +4225,10 @@
 "BLRK": {
 "industry": "",
 "market_cap": 0,
-"misses": 2,
+"misses": 3,
 "sector": "",
 "short_name": "",
-"ts": 1796439722.1237845
+"ts": 1796796165.7181888
 },
 "BLSH": {
 "industry": "Software - Infrastructure",
@@ -4319,12 +4327,12 @@
 "ts": 1794282288.8854127
 },
 "BMN": {
-"industry": "Asset Management",
-"market_cap": 135770912,
-"misses": 0,
-"sector": "Financial Services",
-"short_name": "53753",
-"ts": 1792108248.131906
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796796165.7181888
 },
 "BMNR": {
 "industry": "Capital Markets",
@@ -7202,10 +7210,10 @@
 "CRE": {
 "industry": "",
 "market_cap": 0,
-"misses": 3,
+"misses": 4,
 "sector": "",
 "short_name": "",
-"ts": 1787895590.3401647
+"ts": 1796796165.7181888
 },
 "CRF": {
 "industry": "Asset Management",
@@ -8820,6 +8828,14 @@
 "short_name": "Domino's Pizza Inc",
 "ts": 1793408669.9991624
 },
+"DRDB": {
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796796165.7181888
+},
 "DRH": {
 "industry": "",
 "market_cap": 0,
@@ -9397,10 +9413,10 @@
 "EGAN": {
 "industry": "",
 "market_cap": 0,
-"misses": 4,
+"misses": 5,
 "sector": "",
 "short_name": "",
-"ts": 1792800109.626451
+"ts": 1796796165.7181888
 },
 "EGBN": {
 "industry": "Banks - Regional",
@@ -9779,12 +9795,12 @@
 "ts": 1793408663.4561923
 },
 "ENTX": {
-"industry": "Biotechnology",
-"market_cap": 530194528,
-"misses": 0,
-"sector": "Healthcare",
-"short_name": "Entera Bio Ltd.",
-"ts": 1792627907.4682882
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796796165.7181888
 },
 "ENVA": {
 "industry": "Credit Services",
@@ -10581,10 +10597,10 @@
 "FACT": {
 "industry": "",
 "market_cap": 0,
-"misses": 3,
+"misses": 4,
 "sector": "",
 "short_name": "",
-"ts": 1792714374.1815884
+"ts": 1796796165.7181888
 },
 "FAF": {
 "industry": "Insurance - Specialty",
@@ -10982,6 +10998,14 @@
 "sector": "Technology",
 "short_name": "F5, Inc.",
 "ts": 1793408665.2845445
+},
+"FFTT": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796796165.7181888
 },
 "FG": {
 "industry": "Insurance - Life",
@@ -11432,10 +11456,10 @@
 "FOF": {
 "industry": "",
 "market_cap": 0,
-"misses": 2,
+"misses": 3,
 "sector": "",
 "short_name": "",
-"ts": 1795751171.956393
+"ts": 1796796165.7181888
 },
 "FOR": {
 "industry": "Real Estate - Development",
@@ -11504,10 +11528,10 @@
 "FPH": {
 "industry": "",
 "market_cap": 0,
-"misses": 1,
+"misses": 2,
 "sector": "",
 "short_name": "",
-"ts": 1796439722.1237845
+"ts": 1796796165.7181888
 },
 "FPI": {
 "industry": "REIT - Specialty",
@@ -13344,10 +13368,10 @@
 "HCAI": {
 "industry": "",
 "market_cap": 0,
-"misses": 3,
+"misses": 4,
 "sector": "",
 "short_name": "",
-"ts": 1792800039.5597167
+"ts": 1796796094.9304693
 },
 "HCC": {
 "industry": "Coking Coal",
@@ -15623,10 +15647,10 @@
 "JMSB": {
 "industry": "",
 "market_cap": 0,
-"misses": 4,
+"misses": 5,
 "sector": "",
 "short_name": "",
-"ts": 1792800039.5597167
+"ts": 1796796165.7181888
 },
 "JNJ": {
 "industry": "Drug Manufacturers - General",
@@ -21385,10 +21409,10 @@
 "OPRA": {
 "industry": "",
 "market_cap": 0,
-"misses": 2,
+"misses": 3,
 "sector": "",
 "short_name": "",
-"ts": 1796439722.1237845
+"ts": 1796796165.7181888
 },
 "OPRT": {
 "industry": "Credit Services",
@@ -23925,6 +23949,14 @@
 "short_name": "Rubrik, Inc.",
 "ts": 1793408627.0699134
 },
+"RC": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796796165.7181888
+},
 "RCAT": {
 "industry": "Aerospace & Defense",
 "market_cap": 679578880,
@@ -24016,10 +24048,10 @@
 "RDAG": {
 "industry": "",
 "market_cap": 0,
-"misses": 2,
+"misses": 3,
 "sector": "",
 "short_name": "",
-"ts": 1796439722.1237845
+"ts": 1796796094.9304693
 },
 "RDCM": {
 "industry": "Telecom Services",
@@ -27468,10 +27500,10 @@
 "TANH": {
 "industry": "",
 "market_cap": 0,
-"misses": 4,
+"misses": 5,
 "sector": "",
 "short_name": "",
-"ts": 1792714302.0680707
+"ts": 1796796165.7181888
 },
 "TAOX": {
 "industry": "Capital Markets",
@@ -29923,10 +29955,10 @@
 "VINP": {
 "industry": "",
 "market_cap": 0,
-"misses": 1,
+"misses": 2,
 "sector": "",
 "short_name": "",
-"ts": 1796439722.1237845
+"ts": 1796796165.7181888
 },
 "VIR": {
 "industry": "Biotechnology",
@@ -29975,6 +30007,14 @@
 "sector": "Technology",
 "short_name": "VivoPower PLC",
 "ts": 1790381306.1477873
+},
+"VIVS": {
+"industry": "",
+"market_cap": 0,
+"misses": 2,
+"sector": "",
+"short_name": "",
+"ts": 1796796165.7181888
 },
 "VKI": {
 "industry": "Asset Management",
@@ -31583,6 +31623,14 @@
 "short_name": "Yunji Inc. - American Depositor",
 "ts": 1786140689.3907866
 },
+"YMAT": {
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796796165.7181888
+},
 "YORW": {
 "industry": "Utilities - Regulated Water",
 "market_cap": 515010816,
@@ -31738,10 +31786,10 @@
 "ZKP": {
 "industry": "",
 "market_cap": 0,
-"misses": 2,
+"misses": 3,
 "sector": "",
 "short_name": "",
-"ts": 1796439722.1237845
+"ts": 1796796094.9304693
 },
 "ZM": {
 "industry": "Software - Application",

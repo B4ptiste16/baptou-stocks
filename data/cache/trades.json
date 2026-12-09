@@ -1,101 +1,5 @@
 [
 {
-"_status": "stop",
-"atr": 1.7588,
-"conviction": 99.1,
-"direction": "long",
-"id": "ETON|momentum_leader|2026-05-21",
-"name": "Eton Pharmaceuticals, Inc. - Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 35.0,
-"suggested_on": "2026-05-21",
-"theme": "pharma",
-"theme_label": "Pharma",
-"ticker": "ETON"
-},
-{
-"_status": "expired",
-"atr": 1.2859,
-"conviction": 97.9,
-"direction": "long",
-"id": "RAMP|breakout_52w|2026-05-21",
-"name": "LiveRamp Holdings, Inc. Common Stock",
-"seeded": true,
-"setup": "breakout_52w",
-"setup_label": "Breakout to 52-week highs",
-"signal_price": 37.83,
-"suggested_on": "2026-05-21",
-"theme": "software",
-"theme_label": "Software & SaaS",
-"ticker": "RAMP"
-},
-{
-"_status": "stop",
-"atr": 0.8147,
-"conviction": 96.7,
-"direction": "long",
-"id": "TH|momentum_leader|2026-05-21",
-"name": "Target Hospitality Corp. - Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 18.22,
-"suggested_on": "2026-05-21",
-"theme": "other",
-"theme_label": "Other",
-"ticker": "TH"
-},
-{
-"_status": "stop",
-"atr": 7.9839,
-"conviction": 95.7,
-"direction": "long",
-"id": "SYNA|momentum_leader|2026-05-21",
-"name": "Synaptics Incorporated - Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 132.33,
-"suggested_on": "2026-05-21",
-"theme": "other",
-"theme_label": "Other",
-"ticker": "SYNA"
-},
-{
-"_status": "expired",
-"atr": 66.7487,
-"conviction": 95.6,
-"direction": "short",
-"id": "TDIC|momentum_laggard|2026-05-21",
-"name": "Dreamland Limited - Class A Ordinary Shares",
-"seeded": true,
-"setup": "momentum_laggard",
-"setup_label": "Momentum laggard",
-"signal_price": 13.88,
-"suggested_on": "2026-05-21",
-"theme": "other",
-"theme_label": "Other",
-"ticker": "TDIC"
-},
-{
-"_status": "target",
-"atr": 7.2783,
-"conviction": 94.9,
-"direction": "long",
-"id": "VPG|momentum_leader|2026-05-21",
-"name": "Vishay Precision Group, Inc. Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 104.04,
-"suggested_on": "2026-05-21",
-"theme": "other",
-"theme_label": "Other",
-"ticker": "VPG"
-},
-{
 "_status": "target",
 "atr": 20.4715,
 "conviction": 100.0,
@@ -15741,7 +15645,7 @@
 "ticker": "TRIP"
 },
 {
-"_status": "open",
+"_status": "expired",
 "atr": 1.69,
 "conviction": 96.5,
 "direction": "short",
@@ -15771,7 +15675,7 @@
 "ticker": "VLO"
 },
 {
-"_status": "open",
+"_status": "expired",
 "atr": 1.84,
 "conviction": 85.6,
 "direction": "short",
@@ -28025,7 +27929,7 @@
 "ticker": "DYN"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 8.6,
 "conviction": 82.1,
 "direction": "short",
@@ -30755,7 +30659,7 @@
 "ticker": "WEYS"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 2.55,
 "conviction": 94.8,
 "direction": "long",
@@ -32240,7 +32144,7 @@
 "ticker": "IMXI"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 1.87,
 "conviction": 90.8,
 "direction": "long",
@@ -33170,7 +33074,7 @@
 "ticker": "WWW"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 0.85,
 "conviction": 78.7,
 "direction": "long",
@@ -33725,7 +33629,7 @@
 "ticker": "BILL"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 2.3,
 "conviction": 100.0,
 "direction": "long",
@@ -35030,7 +34934,7 @@
 "ticker": "RNGR"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 1.34,
 "conviction": 81.5,
 "direction": "long",
@@ -35120,7 +35024,7 @@
 "ticker": "PL"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 0.89,
 "conviction": 80.2,
 "direction": "short",
@@ -35270,7 +35174,7 @@
 "ticker": "QBTS"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 0.82,
 "conviction": 91.1,
 "direction": "long",
@@ -36965,7 +36869,7 @@
 "ticker": "CARL"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 25.08,
 "conviction": 74.3,
 "direction": "long",
@@ -37414,7 +37318,7 @@
 "ticker": "HLF"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 0.2,
 "conviction": 71.5,
 "direction": "short",
@@ -38059,7 +37963,7 @@
 "ticker": "BWXT"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 1.7,
 "conviction": 79.4,
 "direction": "long",
@@ -38284,7 +38188,7 @@
 "ticker": "RGTI"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 0.62,
 "conviction": 78.2,
 "direction": "short",
@@ -38299,7 +38203,7 @@
 "ticker": "METC"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 1.02,
 "conviction": 77.5,
 "direction": "short",
@@ -38569,7 +38473,7 @@
 "ticker": "SAIC"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 1.08,
 "conviction": 71.5,
 "direction": "long",
@@ -38959,6 +38863,7 @@
 "ticker": "INSM"
 },
 {
+"_status": "open",
 "atr": 1.27,
 "conviction": 94.7,
 "direction": "short",
@@ -38973,6 +38878,7 @@
 "ticker": "BMNR"
 },
 {
+"_status": "open",
 "atr": 0.91,
 "conviction": 93.1,
 "direction": "short",
@@ -38987,6 +38893,7 @@
 "ticker": "RC"
 },
 {
+"_status": "open",
 "atr": 1.5,
 "conviction": 92.6,
 "direction": "long",
@@ -39001,6 +38908,7 @@
 "ticker": "CARL"
 },
 {
+"_status": "open",
 "atr": 2.21,
 "conviction": 92.0,
 "direction": "long",
@@ -39015,6 +38923,7 @@
 "ticker": "EXPO"
 },
 {
+"_status": "open",
 "atr": 1.16,
 "conviction": 91.7,
 "direction": "short",
@@ -39029,6 +38938,7 @@
 "ticker": "BKV"
 },
 {
+"_status": "open",
 "atr": 7.05,
 "conviction": 90.5,
 "direction": "long",
@@ -39043,6 +38953,7 @@
 "ticker": "CRAI"
 },
 {
+"_status": "open",
 "atr": 0.66,
 "conviction": 87.6,
 "direction": "long",
@@ -39057,6 +38968,7 @@
 "ticker": "SGHT"
 },
 {
+"_status": "open",
 "atr": 0.4,
 "conviction": 84.1,
 "direction": "short",
@@ -39071,6 +38983,7 @@
 "ticker": "SBET"
 },
 {
+"_status": "open",
 "atr": 1.82,
 "conviction": 84.0,
 "direction": "long",
@@ -39085,6 +38998,7 @@
 "ticker": "GXO"
 },
 {
+"_status": "open",
 "atr": 3.67,
 "conviction": 84.0,
 "direction": "long",
@@ -39099,6 +39013,7 @@
 "ticker": "MIDD"
 },
 {
+"_status": "open",
 "atr": 0.64,
 "conviction": 83.9,
 "direction": "long",
@@ -39113,6 +39028,7 @@
 "ticker": "BGIN"
 },
 {
+"_status": "open",
 "atr": 0.69,
 "conviction": 83.7,
 "direction": "long",
@@ -39127,6 +39043,7 @@
 "ticker": "CAE"
 },
 {
+"_status": "open",
 "atr": 3.62,
 "conviction": 82.9,
 "direction": "long",
@@ -39141,6 +39058,7 @@
 "ticker": "BAH"
 },
 {
+"_status": "open",
 "atr": 0.53,
 "conviction": 82.8,
 "direction": "long",
@@ -39155,6 +39073,7 @@
 "ticker": "ASUR"
 },
 {
+"_status": "open",
 "atr": 1.81,
 "conviction": 78.5,
 "direction": "long",
@@ -39169,6 +39088,7 @@
 "ticker": "AEE"
 },
 {
+"_status": "open",
 "atr": 1.03,
 "conviction": 77.0,
 "direction": "long",
@@ -39183,6 +39103,7 @@
 "ticker": "CBC"
 },
 {
+"_status": "open",
 "atr": 11.32,
 "conviction": 76.1,
 "direction": "long",
@@ -39197,6 +39118,7 @@
 "ticker": "CBOE"
 },
 {
+"_status": "open",
 "atr": 2.02,
 "conviction": 76.0,
 "direction": "short",
@@ -39211,6 +39133,7 @@
 "ticker": "GOVX"
 },
 {
+"_status": "open",
 "atr": 0.2,
 "conviction": 74.5,
 "direction": "short",
@@ -39225,6 +39148,7 @@
 "ticker": "EGY"
 },
 {
+"_status": "open",
 "atr": 4.86,
 "conviction": 73.7,
 "direction": "long",
@@ -39239,6 +39163,7 @@
 "ticker": "CDNA"
 },
 {
+"_status": "open",
 "atr": 3.52,
 "conviction": 73.1,
 "direction": "long",
@@ -39253,6 +39178,7 @@
 "ticker": "RBLX"
 },
 {
+"_status": "open",
 "atr": 7.12,
 "conviction": 72.7,
 "direction": "short",
@@ -39267,6 +39193,7 @@
 "ticker": "RH"
 },
 {
+"_status": "open",
 "atr": 2.15,
 "conviction": 72.5,
 "direction": "short",
@@ -39281,6 +39208,7 @@
 "ticker": "SMCI"
 },
 {
+"_status": "open",
 "atr": 0.02,
 "conviction": 72.4,
 "direction": "long",
@@ -39295,6 +39223,7 @@
 "ticker": "CEPF"
 },
 {
+"_status": "open",
 "atr": 0.3,
 "conviction": 72.3,
 "direction": "short",
@@ -39307,5 +39236,355 @@
 "theme": "hardware",
 "theme_label": "Hardware & Electronics",
 "ticker": "SSYS"
+},
+{
+"atr": 28.38,
+"conviction": 95.2,
+"direction": "long",
+"id": "REGN|momentum_leader|2026-12-08",
+"name": "Regeneron Pharmaceuticals, Inc.",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 1060.48,
+"suggested_on": "2026-12-08",
+"theme": "biotech",
+"theme_label": "Biotech",
+"ticker": "REGN"
+},
+{
+"atr": 0.33,
+"conviction": 93.7,
+"direction": "short",
+"id": "MBLY|momentum_laggard|2026-12-08",
+"name": "Mobileye Global Inc. - Class A Common Stock",
+"setup": "momentum_laggard",
+"setup_label": "Momentum laggard",
+"signal_price": 4.25,
+"suggested_on": "2026-12-08",
+"theme": "other",
+"theme_label": "Other",
+"ticker": "MBLY"
+},
+{
+"atr": 0.74,
+"conviction": 93.7,
+"direction": "long",
+"id": "SBGI|golden_cross|2026-12-08",
+"name": "Sinclair, Inc.",
+"setup": "golden_cross",
+"setup_label": "Fresh golden cross",
+"signal_price": 16.58,
+"suggested_on": "2026-12-08",
+"theme": "media",
+"theme_label": "Media & Entertainment",
+"ticker": "SBGI"
+},
+{
+"atr": 9.36,
+"conviction": 92.2,
+"direction": "long",
+"id": "SN|momentum_leader|2026-12-08",
+"name": "SharkNinja, Inc.",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 254.95,
+"suggested_on": "2026-12-08",
+"theme": "consumer",
+"theme_label": "Consumer Brands",
+"ticker": "SN"
+},
+{
+"atr": 2.11,
+"conviction": 87.8,
+"direction": "long",
+"id": "IBEX|momentum_leader|2026-12-08",
+"name": "IBEX Limited",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 61.69,
+"suggested_on": "2026-12-08",
+"theme": "software",
+"theme_label": "Software & SaaS",
+"ticker": "IBEX"
+},
+{
+"atr": 3.16,
+"conviction": 85.9,
+"direction": "long",
+"id": "GTLB|momentum_leader|2026-12-08",
+"name": "GitLab Inc.",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 57.64,
+"suggested_on": "2026-12-08",
+"theme": "software",
+"theme_label": "Software & SaaS",
+"ticker": "GTLB"
+},
+{
+"atr": 0.53,
+"conviction": 84.0,
+"direction": "long",
+"id": "HAYW|golden_cross|2026-12-08",
+"name": "Hayward Holdings, Inc.",
+"setup": "golden_cross",
+"setup_label": "Fresh golden cross",
+"signal_price": 16.53,
+"suggested_on": "2026-12-08",
+"theme": "industrials",
+"theme_label": "Industrials & Machinery",
+"ticker": "HAYW"
+},
+{
+"atr": 0.98,
+"conviction": 83.0,
+"direction": "short",
+"id": "NRIX|death_cross|2026-12-08",
+"name": "Nurix Therapeutics, Inc.",
+"setup": "death_cross",
+"setup_label": "Fresh death cross",
+"signal_price": 14.26,
+"suggested_on": "2026-12-08",
+"theme": "biotech",
+"theme_label": "Biotech",
+"ticker": "NRIX"
+},
+{
+"atr": 0.83,
+"conviction": 83.0,
+"direction": "short",
+"id": "QXL|death_cross|2026-12-08",
+"name": "Quantum X Labs Inc.",
+"setup": "death_cross",
+"setup_label": "Fresh death cross",
+"signal_price": 3.1,
+"suggested_on": "2026-12-08",
+"theme": "software",
+"theme_label": "Software & SaaS",
+"ticker": "QXL"
+},
+{
+"atr": 12.99,
+"conviction": 79.6,
+"direction": "short",
+"id": "CRDO|momentum_laggard|2026-12-08",
+"name": "Credo Technology Group Holding ",
+"setup": "momentum_laggard",
+"setup_label": "Momentum laggard",
+"signal_price": 90.85,
+"suggested_on": "2026-12-08",
+"theme": "ai_semis",
+"theme_label": "AI & Semiconductors",
+"ticker": "CRDO"
+},
+{
+"atr": 0.72,
+"conviction": 76.3,
+"direction": "long",
+"id": "SPWR|momentum_leader|2026-12-08",
+"name": "SunPower Inc.",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 5.28,
+"suggested_on": "2026-12-08",
+"theme": "clean_energy",
+"theme_label": "Clean Energy & Solar",
+"ticker": "SPWR"
+},
+{
+"atr": 4.08,
+"conviction": 75.5,
+"direction": "long",
+"id": "HWKN|golden_cross|2026-12-08",
+"name": "Hawkins, Inc.",
+"setup": "golden_cross",
+"setup_label": "Fresh golden cross",
+"signal_price": 153.79,
+"suggested_on": "2026-12-08",
+"theme": "materials",
+"theme_label": "Chemicals & Materials",
+"ticker": "HWKN"
+},
+{
+"atr": 1.65,
+"conviction": 74.2,
+"direction": "short",
+"id": "WHR|momentum_laggard|2026-12-08",
+"name": "Whirlpool Corporation",
+"setup": "momentum_laggard",
+"setup_label": "Momentum laggard",
+"signal_price": 22.33,
+"suggested_on": "2026-12-08",
+"theme": "consumer",
+"theme_label": "Consumer Brands",
+"ticker": "WHR"
+},
+{
+"atr": 4.82,
+"conviction": 73.5,
+"direction": "long",
+"id": "GATX|golden_cross|2026-12-08",
+"name": "GATX Corporation Common Stock",
+"setup": "golden_cross",
+"setup_label": "Fresh golden cross",
+"signal_price": 191.46,
+"suggested_on": "2026-12-08",
+"theme": "other",
+"theme_label": "Other",
+"ticker": "GATX"
+},
+{
+"atr": 1.59,
+"conviction": 71.7,
+"direction": "long",
+"id": "ADPT|momentum_leader|2026-12-08",
+"name": "Adaptive Biotechnologies Corpor",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 31.76,
+"suggested_on": "2026-12-08",
+"theme": "medtech",
+"theme_label": "Medical Devices & Diagnostics",
+"ticker": "ADPT"
+},
+{
+"atr": 0.51,
+"conviction": 71.7,
+"direction": "short",
+"id": "ALOY|momentum_laggard|2026-12-08",
+"name": "REalloys Inc. - Common Stock",
+"setup": "momentum_laggard",
+"setup_label": "Momentum laggard",
+"signal_price": 3.77,
+"suggested_on": "2026-12-08",
+"theme": "other",
+"theme_label": "Other",
+"ticker": "ALOY"
+},
+{
+"atr": 1.8,
+"conviction": 71.7,
+"direction": "short",
+"id": "SEDG|momentum_laggard|2026-12-08",
+"name": "SolarEdge Technologies, Inc.",
+"setup": "momentum_laggard",
+"setup_label": "Momentum laggard",
+"signal_price": 20.16,
+"suggested_on": "2026-12-08",
+"theme": "clean_energy",
+"theme_label": "Clean Energy & Solar",
+"ticker": "SEDG"
+},
+{
+"atr": 0.8,
+"conviction": 71.6,
+"direction": "short",
+"id": "BYND|trend_breakdown|2026-12-08",
+"name": "Beyond Meat, Inc.",
+"setup": "trend_breakdown",
+"setup_label": "Rally into resistance in a downtrend",
+"signal_price": 7.1,
+"suggested_on": "2026-12-08",
+"theme": "food_bev",
+"theme_label": "Food & Beverage",
+"ticker": "BYND"
+},
+{
+"atr": 0.74,
+"conviction": 71.5,
+"direction": "long",
+"id": "ZIM|momentum_leader|2026-12-08",
+"name": "ZIM Integrated Shipping Service",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 32.53,
+"suggested_on": "2026-12-08",
+"theme": "shipping",
+"theme_label": "Shipping & Tankers",
+"ticker": "ZIM"
+},
+{
+"atr": 0.75,
+"conviction": 71.3,
+"direction": "short",
+"id": "FRNM|death_cross|2026-12-08",
+"name": "Freenome, Inc.",
+"setup": "death_cross",
+"setup_label": "Fresh death cross",
+"signal_price": 8.58,
+"suggested_on": "2026-12-08",
+"theme": "medtech",
+"theme_label": "Medical Devices & Diagnostics",
+"ticker": "FRNM"
+},
+{
+"atr": 1.17,
+"conviction": 70.6,
+"direction": "long",
+"id": "FIRY|momentum_leader|2026-12-08",
+"name": "Firy Inc.",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 18.89,
+"suggested_on": "2026-12-08",
+"theme": "gaming",
+"theme_label": "Gaming & Casinos",
+"ticker": "FIRY"
+},
+{
+"atr": 22.76,
+"conviction": 69.9,
+"direction": "long",
+"id": "CACI|momentum_leader|2026-12-08",
+"name": "CACI International, Inc.",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 735.69,
+"suggested_on": "2026-12-08",
+"theme": "space_defense",
+"theme_label": "Space, Defense & Aerospace",
+"ticker": "CACI"
+},
+{
+"atr": 5.68,
+"conviction": 69.7,
+"direction": "long",
+"id": "DLTR|momentum_leader|2026-12-08",
+"name": "Dollar Tree, Inc.",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 149.9,
+"suggested_on": "2026-12-08",
+"theme": "retail",
+"theme_label": "Retail & E-commerce",
+"ticker": "DLTR"
+},
+{
+"atr": 0.23,
+"conviction": 69.7,
+"direction": "short",
+"id": "SCM|breakdown_52w|2026-12-08",
+"name": "Stellus Capital Investment Corp",
+"setup": "breakdown_52w",
+"setup_label": "Breakdown to 52-week lows",
+"signal_price": 5.75,
+"suggested_on": "2026-12-08",
+"theme": "capital_mkts",
+"theme_label": "Capital Markets & Asset Managers",
+"ticker": "SCM"
+},
+{
+"atr": 2.45,
+"conviction": 69.3,
+"direction": "short",
+"id": "KNF|trend_breakdown|2026-12-08",
+"name": "Knife Riv Holding Co.",
+"setup": "trend_breakdown",
+"setup_label": "Rally into resistance in a downtrend",
+"signal_price": 53.34,
+"suggested_on": "2026-12-08",
+"theme": "homebuild",
+"theme_label": "Homebuilders & Construction",
+"ticker": "KNF"
 }
 ]
