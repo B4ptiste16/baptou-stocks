@@ -2969,12 +2969,12 @@
 "ts": 1793675142.2578974
 },
 "AVZO": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1796796165.7181888
+"industry": "Biotechnology",
+"market_cap": 719231040,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Avenzo Therapeutics, Inc.",
+"ts": 1796896448.7542741
 },
 "AWF": {
 "industry": "Asset Management",
@@ -4327,12 +4327,12 @@
 "ts": 1794282288.8854127
 },
 "BMN": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1796796165.7181888
+"industry": "Asset Management",
+"market_cap": 135248368,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "53753",
+"ts": 1796896471.2965798
 },
 "BMNR": {
 "industry": "Capital Markets",
@@ -7122,10 +7122,11 @@
 },
 "CPZ": {
 "industry": "Asset Management",
-"market_cap": 257770704,
+"market_cap": 245402432,
+"misses": 0,
 "sector": "Financial Services",
 "short_name": "Calamos Long/Short Equity & Dyn",
-"ts": 1785450785.7934687
+"ts": 1796896471.3873296
 },
 "CR": {
 "industry": "Specialty Industrial Machinery",
@@ -8829,12 +8830,12 @@
 "ts": 1793408669.9991624
 },
 "DRDB": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1796796165.7181888
+"industry": "Shell Companies",
+"market_cap": 331813344,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Roman DBDR Acquisition Corp. II",
+"ts": 1796896471.39864
 },
 "DRH": {
 "industry": "",
@@ -9795,12 +9796,12 @@
 "ts": 1793408663.4561923
 },
 "ENTX": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1796796165.7181888
+"industry": "Biotechnology",
+"market_cap": 599033984,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Entera Bio Ltd.",
+"ts": 1796896471.2563782
 },
 "ENVA": {
 "industry": "Credit Services",
@@ -10266,6 +10267,14 @@
 "short_name": "Eaton Vance Corporation Eaton V",
 "ts": 1794450379.3415034
 },
+"ETX": {
+"industry": "Asset Management",
+"market_cap": 185886736,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Eaton Vance Municipal Income 20",
+"ts": 1796896471.4150145
+},
 "ETY": {
 "industry": "Asset Management",
 "market_cap": 2190108416,
@@ -10714,11 +10723,11 @@
 },
 "FBYD": {
 "industry": "Conglomerates",
-"market_cap": 332466464,
+"market_cap": 200352864,
 "misses": 0,
 "sector": "Industrials",
 "short_name": "Falcon's Beyond Global, Inc.",
-"ts": 1789430597.9527314
+"ts": 1796896448.7277172
 },
 "FC": {
 "industry": "Education & Training Services",
@@ -11000,12 +11009,12 @@
 "ts": 1793408665.2845445
 },
 "FFTT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1796796165.7181888
+"industry": "Engineering & Construction",
+"market_cap": 13611285,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Masonglory Limited",
+"ts": 1796896448.737029
 },
 "FG": {
 "industry": "Insurance - Life",
@@ -11526,12 +11535,12 @@
 "ts": 1794013502.8324456
 },
 "FPH": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1796796165.7181888
+"industry": "Real Estate - Development",
+"market_cap": 663217280,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Five Point Holdings, LLC",
+"ts": 1796896471.2511613
 },
 "FPI": {
 "industry": "REIT - Specialty",
@@ -23950,12 +23959,12 @@
 "ts": 1793408627.0699134
 },
 "RC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1796796165.7181888
+"industry": "REIT - Mortgage",
+"market_cap": 70190800,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Ready Capital Corporation",
+"ts": 1796896448.7279592
 },
 "RCAT": {
 "industry": "Aerospace & Defense",
@@ -28560,6 +28569,14 @@
 "short_name": "TripAdvisor, Inc.",
 "ts": 1793408628.9357626
 },
+"TRLN": {
+"industry": "",
+"market_cap": 0,
+"misses": 1,
+"sector": "",
+"short_name": "",
+"ts": 1796896471.0892076
+},
 "TRLV": {
 "industry": "Drug Manufacturers - Specialty & Generic",
 "market_cap": 2233756672,
@@ -28743,6 +28760,14 @@
 "sector": "Healthcare",
 "short_name": "Taysha Gene Therapies, Inc.",
 "ts": 1794282320.4567444
+},
+"TSI": {
+"industry": "Asset Management",
+"market_cap": 273332704,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "TCW Strategic Income Fund, Inc.",
+"ts": 1796896471.4159756
 },
 "TSLA": {
 "industry": "Auto Manufacturers",
@@ -29953,12 +29978,12 @@
 "ts": 1793408670.2839594
 },
 "VINP": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1796796165.7181888
+"industry": "Asset Management",
+"market_cap": 596461696,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Vinci Compass Investments Ltd.",
+"ts": 1796896471.2594016
 },
 "VIR": {
 "industry": "Biotechnology",
@@ -30009,12 +30034,12 @@
 "ts": 1790381306.1477873
 },
 "VIVS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1796796165.7181888
+"industry": "Biotechnology",
+"market_cap": 3549259,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "VivoSim Labs, Inc.",
+"ts": 1796896448.7360015
 },
 "VKI": {
 "industry": "Asset Management",
@@ -31624,12 +31649,12 @@
 "ts": 1786140689.3907866
 },
 "YMAT": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1796796165.7181888
+"industry": "Specialty Chemicals",
+"market_cap": 5809009,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "J-Star Holding Co., Ltd.",
+"ts": 1796896471.3309445
 },
 "YORW": {
 "industry": "Utilities - Regulated Water",
