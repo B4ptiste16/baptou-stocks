@@ -1,230 +1,6 @@
 [
 {
 "_status": "stop",
-"atr": 4.0647,
-"conviction": 100.0,
-"direction": "long",
-"id": "BAND|momentum_leader|2026-06-01",
-"name": "Bandwidth Inc. - Class A Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 70.89,
-"suggested_on": "2026-06-01",
-"theme": "software",
-"theme_label": "Software & SaaS",
-"ticker": "BAND"
-},
-{
-"_status": "stop",
-"atr": 2.3467,
-"conviction": 100.0,
-"direction": "long",
-"id": "BRKR|golden_cross|2026-06-01",
-"name": "Bruker Corporation - Common Stock",
-"seeded": true,
-"setup": "golden_cross",
-"setup_label": "Fresh golden cross",
-"signal_price": 58.39,
-"suggested_on": "2026-06-01",
-"theme": "medtech",
-"theme_label": "Medical Devices & Diagnostics",
-"ticker": "BRKR"
-},
-{
-"_status": "stop",
-"atr": 4.1891,
-"conviction": 100.0,
-"direction": "long",
-"id": "FROG|momentum_leader|2026-06-01",
-"name": "JFrog Ltd. - Ordinary shares",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 88.31,
-"suggested_on": "2026-06-01",
-"theme": "software",
-"theme_label": "Software & SaaS",
-"ticker": "FROG"
-},
-{
-"_status": "stop",
-"atr": 8.1002,
-"conviction": 100.0,
-"direction": "long",
-"id": "SNX|momentum_leader|2026-06-01",
-"name": "TD SYNNEX Corporation Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 269.97,
-"suggested_on": "2026-06-01",
-"theme": "software",
-"theme_label": "Software & SaaS",
-"ticker": "SNX"
-},
-{
-"_status": "stop",
-"atr": 1.2847,
-"conviction": 98.9,
-"direction": "short",
-"id": "KMPR|momentum_laggard|2026-06-01",
-"name": "Kemper Corporation",
-"seeded": true,
-"setup": "momentum_laggard",
-"setup_label": "Momentum laggard",
-"signal_price": 25.05,
-"suggested_on": "2026-06-01",
-"theme": "other",
-"theme_label": "Other",
-"ticker": "KMPR"
-},
-{
-"_status": "stop",
-"atr": 0.8664,
-"conviction": 98.0,
-"direction": "long",
-"id": "CRSR|golden_cross|2026-06-01",
-"name": "Corsair Gaming, Inc. - Common Stock",
-"seeded": true,
-"setup": "golden_cross",
-"setup_label": "Fresh golden cross",
-"signal_price": 11.48,
-"suggested_on": "2026-06-01",
-"theme": "other",
-"theme_label": "Other",
-"ticker": "CRSR"
-},
-{
-"_status": "stop",
-"atr": 2.2046,
-"conviction": 100.0,
-"direction": "long",
-"id": "AIP|momentum_leader|2026-06-02",
-"name": "Arteris, Inc.  - Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 37.94,
-"suggested_on": "2026-06-02",
-"theme": "ai_semis",
-"theme_label": "AI & Semiconductors",
-"ticker": "AIP"
-},
-{
-"_status": "stop",
-"atr": 7.575,
-"conviction": 100.0,
-"direction": "long",
-"id": "ARW|momentum_leader|2026-06-02",
-"name": "Arrow Electronics, Inc. Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 228.4,
-"suggested_on": "2026-06-02",
-"theme": "software",
-"theme_label": "Software & SaaS",
-"ticker": "ARW"
-},
-{
-"_status": "stop",
-"atr": 9.3684,
-"conviction": 100.0,
-"direction": "long",
-"id": "INOD|momentum_leader|2026-06-02",
-"name": "Innodata Inc. - Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 114.22,
-"suggested_on": "2026-06-02",
-"theme": "other",
-"theme_label": "Other",
-"ticker": "INOD"
-},
-{
-"_status": "stop",
-"atr": 7.3805,
-"conviction": 100.0,
-"direction": "short",
-"id": "PODD|momentum_laggard|2026-06-02",
-"name": "Insulet Corporation - Common Stock",
-"seeded": true,
-"setup": "momentum_laggard",
-"setup_label": "Momentum laggard",
-"signal_price": 142.43,
-"suggested_on": "2026-06-02",
-"theme": "medtech",
-"theme_label": "Medical Devices & Diagnostics",
-"ticker": "PODD"
-},
-{
-"_status": "expired",
-"atr": 0.1506,
-"conviction": 100.0,
-"direction": "long",
-"id": "GBTG|golden_cross|2026-06-03",
-"name": "Global Business Travel Group, Inc. Class A Common Stock",
-"seeded": true,
-"setup": "golden_cross",
-"setup_label": "Fresh golden cross",
-"signal_price": 9.37,
-"suggested_on": "2026-06-03",
-"theme": "travel",
-"theme_label": "Travel & Leisure",
-"ticker": "GBTG"
-},
-{
-"_status": "stop",
-"atr": 6.6237,
-"conviction": 100.0,
-"direction": "long",
-"id": "ON|momentum_leader|2026-06-03",
-"name": "ON Semiconductor Corporation - Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 133.93,
-"suggested_on": "2026-06-03",
-"theme": "ai_semis",
-"theme_label": "AI & Semiconductors",
-"ticker": "ON"
-},
-{
-"_status": "expired",
-"atr": 0.2568,
-"conviction": 99.4,
-"direction": "short",
-"id": "NUS|momentum_laggard|2026-06-03",
-"name": "Nu Skin Enterprises, Inc. Common Stock",
-"seeded": true,
-"setup": "momentum_laggard",
-"setup_label": "Momentum laggard",
-"signal_price": 5.28,
-"suggested_on": "2026-06-03",
-"theme": "consumer",
-"theme_label": "Consumer Brands",
-"ticker": "NUS"
-},
-{
-"_status": "stop",
-"atr": 13.3231,
-"conviction": 99.0,
-"direction": "long",
-"id": "DDOG|momentum_leader|2026-06-03",
-"name": "Datadog, Inc. - Class A Common Stock",
-"seeded": true,
-"setup": "momentum_leader",
-"setup_label": "Momentum leader",
-"signal_price": 250.33,
-"suggested_on": "2026-06-03",
-"theme": "ai_semis",
-"theme_label": "AI & Semiconductors",
-"ticker": "DDOG"
-},
-{
-"_status": "stop",
 "atr": 7.9161,
 "conviction": 100.0,
 "direction": "long",
@@ -26226,7 +26002,7 @@
 "ticker": "KOD"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 3.48,
 "conviction": 88.8,
 "direction": "long",
@@ -29271,7 +29047,7 @@
 "ticker": "EXPO"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 0.66,
 "conviction": 86.1,
 "direction": "long",
@@ -29526,7 +29302,7 @@
 "ticker": "DFIN"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 0.99,
 "conviction": 93.1,
 "direction": "short",
@@ -33996,7 +33772,7 @@
 "ticker": "CBRL"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 3.81,
 "conviction": 99.7,
 "direction": "short",
@@ -34641,7 +34417,7 @@
 "ticker": "WST"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 1.03,
 "conviction": 80.7,
 "direction": "short",
@@ -36561,7 +36337,7 @@
 "ticker": "ACHC"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 0.23,
 "conviction": 73.1,
 "direction": "short",
@@ -36920,7 +36696,7 @@
 "ticker": "DAR"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 3.34,
 "conviction": 71.9,
 "direction": "short",
@@ -37145,7 +36921,7 @@
 "ticker": "BNAI"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 0.53,
 "conviction": 82.6,
 "direction": "short",
@@ -37625,7 +37401,7 @@
 "ticker": "SR"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 0.05,
 "conviction": 79.2,
 "direction": "long",
@@ -37805,7 +37581,7 @@
 "ticker": "ADTN"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 1.03,
 "conviction": 79.1,
 "direction": "short",
@@ -38060,7 +37836,7 @@
 "ticker": "FSM"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 3.47,
 "conviction": 72.0,
 "direction": "long",
@@ -38795,7 +38571,7 @@
 "ticker": "CDNA"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 3.52,
 "conviction": 73.1,
 "direction": "long",
@@ -39215,7 +38991,7 @@
 "ticker": "DLTR"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 0.23,
 "conviction": 69.7,
 "direction": "short",
@@ -39260,7 +39036,7 @@
 "ticker": "CRTO"
 },
 {
-"_status": "open",
+"_status": "target",
 "atr": 2.18,
 "conviction": 90.6,
 "direction": "long",
@@ -40535,7 +40311,7 @@
 "ticker": "JOUT"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 1.79,
 "conviction": 78.8,
 "direction": "short",
@@ -40670,7 +40446,7 @@
 "ticker": "NLOP"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 6.11,
 "conviction": 75.6,
 "direction": "long",
@@ -40700,7 +40476,7 @@
 "ticker": "BFC"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 1.17,
 "conviction": 74.6,
 "direction": "short",
@@ -41075,7 +40851,7 @@
 "ticker": "IFN"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 0.24,
 "conviction": 71.3,
 "direction": "short",
@@ -41255,7 +41031,7 @@
 "ticker": "USCB"
 },
 {
-"_status": "open",
+"_status": "stop",
 "atr": 0.31,
 "conviction": 79.0,
 "direction": "short",
@@ -41870,6 +41646,7 @@
 "ticker": "TKO"
 },
 {
+"_status": "open",
 "atr": 0.85,
 "conviction": 94.9,
 "direction": "short",
@@ -41884,6 +41661,7 @@
 "ticker": "WSBC"
 },
 {
+"_status": "open",
 "atr": 3.89,
 "conviction": 94.7,
 "direction": "long",
@@ -41898,6 +41676,7 @@
 "ticker": "BAH"
 },
 {
+"_status": "open",
 "atr": 1.6,
 "conviction": 92.9,
 "direction": "long",
@@ -41912,6 +41691,7 @@
 "ticker": "UPBD"
 },
 {
+"_status": "open",
 "atr": 0.77,
 "conviction": 91.8,
 "direction": "long",
@@ -41926,6 +41706,7 @@
 "ticker": "FENC"
 },
 {
+"_status": "open",
 "atr": 0.66,
 "conviction": 90.9,
 "direction": "short",
@@ -41940,6 +41721,7 @@
 "ticker": "FFBC"
 },
 {
+"_status": "open",
 "atr": 0.51,
 "conviction": 89.7,
 "direction": "short",
@@ -41954,6 +41736,7 @@
 "ticker": "FBP"
 },
 {
+"_status": "open",
 "atr": 0.39,
 "conviction": 87.3,
 "direction": "long",
@@ -41968,6 +41751,7 @@
 "ticker": "IMMR"
 },
 {
+"_status": "open",
 "atr": 3.82,
 "conviction": 86.7,
 "direction": "short",
@@ -41982,6 +41766,7 @@
 "ticker": "CFR"
 },
 {
+"_status": "open",
 "atr": 1.91,
 "conviction": 85.6,
 "direction": "short",
@@ -41996,6 +41781,7 @@
 "ticker": "CLMT"
 },
 {
+"_status": "open",
 "atr": 0.52,
 "conviction": 84.5,
 "direction": "short",
@@ -42010,6 +41796,7 @@
 "ticker": "PATH"
 },
 {
+"_status": "open",
 "atr": 0.22,
 "conviction": 82.8,
 "direction": "long",
@@ -42024,6 +41811,7 @@
 "ticker": "SORN"
 },
 {
+"_status": "open",
 "atr": 1.99,
 "conviction": 82.4,
 "direction": "long",
@@ -42038,6 +41826,7 @@
 "ticker": "PSN"
 },
 {
+"_status": "open",
 "atr": 2.38,
 "conviction": 81.7,
 "direction": "long",
@@ -42052,6 +41841,7 @@
 "ticker": "MMYT"
 },
 {
+"_status": "open",
 "atr": 5.0,
 "conviction": 81.2,
 "direction": "long",
@@ -42066,6 +41856,7 @@
 "ticker": "CSCO"
 },
 {
+"_status": "open",
 "atr": 2.64,
 "conviction": 80.0,
 "direction": "long",
@@ -42080,6 +41871,7 @@
 "ticker": "AVRX"
 },
 {
+"_status": "open",
 "atr": 12.2,
 "conviction": 79.1,
 "direction": "long",
@@ -42094,6 +41886,7 @@
 "ticker": "ROP"
 },
 {
+"_status": "open",
 "atr": 5.93,
 "conviction": 77.8,
 "direction": "short",
@@ -42108,6 +41901,7 @@
 "ticker": "SPXC"
 },
 {
+"_status": "open",
 "atr": 0.49,
 "conviction": 76.9,
 "direction": "long",
@@ -42122,6 +41916,7 @@
 "ticker": "APLE"
 },
 {
+"_status": "open",
 "atr": 0.92,
 "conviction": 75.7,
 "direction": "short",
@@ -42136,6 +41931,7 @@
 "ticker": "DFH"
 },
 {
+"_status": "open",
 "atr": 0.36,
 "conviction": 73.0,
 "direction": "short",
@@ -42150,6 +41946,7 @@
 "ticker": "LCUT"
 },
 {
+"_status": "open",
 "atr": 7.61,
 "conviction": 73.0,
 "direction": "long",
@@ -42164,6 +41961,7 @@
 "ticker": "ORKA"
 },
 {
+"_status": "open",
 "atr": 0.52,
 "conviction": 72.5,
 "direction": "long",
@@ -42178,6 +41976,7 @@
 "ticker": "RSKD"
 },
 {
+"_status": "open",
 "atr": 6.65,
 "conviction": 72.3,
 "direction": "long",
@@ -42192,6 +41991,7 @@
 "ticker": "PAC"
 },
 {
+"_status": "open",
 "atr": 1.05,
 "conviction": 72.2,
 "direction": "short",
@@ -42206,6 +42006,7 @@
 "ticker": "LZB"
 },
 {
+"_status": "open",
 "atr": 1.28,
 "conviction": 72.1,
 "direction": "long",
@@ -42218,5 +42019,355 @@
 "theme": "biotech",
 "theme_label": "Biotech",
 "ticker": "RLAY"
+},
+{
+"atr": 0.69,
+"conviction": 97.2,
+"direction": "long",
+"id": "TLS|momentum_leader|2026-12-21",
+"name": "Telos Corporation",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 11.81,
+"suggested_on": "2026-12-21",
+"theme": "software",
+"theme_label": "Software & SaaS",
+"ticker": "TLS"
+},
+{
+"atr": 2.41,
+"conviction": 96.2,
+"direction": "long",
+"id": "RDWR|momentum_leader|2026-12-21",
+"name": "Radware Ltd.",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 47.4,
+"suggested_on": "2026-12-21",
+"theme": "software",
+"theme_label": "Software & SaaS",
+"ticker": "RDWR"
+},
+{
+"atr": 0.73,
+"conviction": 95.3,
+"direction": "long",
+"id": "BB|momentum_leader|2026-12-21",
+"name": "BlackBerry Limited Common Stock",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 13.39,
+"suggested_on": "2026-12-21",
+"theme": "other",
+"theme_label": "Other",
+"ticker": "BB"
+},
+{
+"atr": 1.24,
+"conviction": 93.1,
+"direction": "short",
+"id": "CSBR|parabolic_fade|2026-12-21",
+"name": "Champions Oncology, Inc. - Common Stock",
+"setup": "parabolic_fade",
+"setup_label": "Parabolic move losing steam",
+"signal_price": 13.1,
+"suggested_on": "2026-12-21",
+"theme": "biotech",
+"theme_label": "Biotech",
+"ticker": "CSBR"
+},
+{
+"atr": 2.57,
+"conviction": 86.9,
+"direction": "long",
+"id": "ACM|golden_cross|2026-12-21",
+"name": "AECOM Common Stock",
+"setup": "golden_cross",
+"setup_label": "Fresh golden cross",
+"signal_price": 81.17,
+"suggested_on": "2026-12-21",
+"theme": "other",
+"theme_label": "Other",
+"ticker": "ACM"
+},
+{
+"atr": 0.32,
+"conviction": 86.8,
+"direction": "short",
+"id": "SSTK|trend_breakdown|2026-12-21",
+"name": "Shutterstock, Inc.",
+"setup": "trend_breakdown",
+"setup_label": "Rally into resistance in a downtrend",
+"signal_price": 3.14,
+"suggested_on": "2026-12-21",
+"theme": "internet",
+"theme_label": "Internet & Platforms",
+"ticker": "SSTK"
+},
+{
+"atr": 0.81,
+"conviction": 82.6,
+"direction": "long",
+"id": "SARO|golden_cross|2026-12-21",
+"name": "StandardAero, Inc.",
+"setup": "golden_cross",
+"setup_label": "Fresh golden cross",
+"signal_price": 29.23,
+"suggested_on": "2026-12-21",
+"theme": "space_defense",
+"theme_label": "Space, Defense & Aerospace",
+"ticker": "SARO"
+},
+{
+"atr": 0.33,
+"conviction": 81.5,
+"direction": "short",
+"id": "TFSL|death_cross|2026-12-21",
+"name": "TFS Financial Corporation",
+"setup": "death_cross",
+"setup_label": "Fresh death cross",
+"signal_price": 13.97,
+"suggested_on": "2026-12-21",
+"theme": "banks",
+"theme_label": "Banks",
+"ticker": "TFSL"
+},
+{
+"atr": 1.26,
+"conviction": 79.3,
+"direction": "short",
+"id": "EUDA|momentum_laggard|2026-12-21",
+"name": "Euda Health Holdings Limited - Class A Ordinary Shares",
+"setup": "momentum_laggard",
+"setup_label": "Momentum laggard",
+"signal_price": 5.74,
+"suggested_on": "2026-12-21",
+"theme": "medtech",
+"theme_label": "Medical Devices & Diagnostics",
+"ticker": "EUDA"
+},
+{
+"atr": 1.73,
+"conviction": 77.0,
+"direction": "short",
+"id": "SHOO|death_cross|2026-12-21",
+"name": "Steven Madden, Ltd.",
+"setup": "death_cross",
+"setup_label": "Fresh death cross",
+"signal_price": 30.73,
+"suggested_on": "2026-12-21",
+"theme": "consumer",
+"theme_label": "Consumer Brands",
+"ticker": "SHOO"
+},
+{
+"atr": 0.94,
+"conviction": 75.6,
+"direction": "long",
+"id": "SONO|momentum_leader|2026-12-21",
+"name": "Sonos, Inc.",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 20.88,
+"suggested_on": "2026-12-21",
+"theme": "hardware",
+"theme_label": "Hardware & Electronics",
+"ticker": "SONO"
+},
+{
+"atr": 0.59,
+"conviction": 75.5,
+"direction": "short",
+"id": "FFIN|breakdown_52w|2026-12-21",
+"name": "First Financial Bankshares, Inc. - Common Stock",
+"setup": "breakdown_52w",
+"setup_label": "Breakdown to 52-week lows",
+"signal_price": 25.11,
+"suggested_on": "2026-12-21",
+"theme": "banks",
+"theme_label": "Banks",
+"ticker": "FFIN"
+},
+{
+"atr": 0.88,
+"conviction": 75.1,
+"direction": "short",
+"id": "PKBK|death_cross|2026-12-21",
+"name": "Parke Bancorp, Inc.",
+"setup": "death_cross",
+"setup_label": "Fresh death cross",
+"signal_price": 27.83,
+"suggested_on": "2026-12-21",
+"theme": "banks",
+"theme_label": "Banks",
+"ticker": "PKBK"
+},
+{
+"atr": 0.95,
+"conviction": 74.9,
+"direction": "short",
+"id": "BLNK|momentum_laggard|2026-12-21",
+"name": "Blink Energy Co. - Common Stock",
+"setup": "momentum_laggard",
+"setup_label": "Momentum laggard",
+"signal_price": 5.92,
+"suggested_on": "2026-12-21",
+"theme": "ev_auto",
+"theme_label": "Autos & EV",
+"ticker": "BLNK"
+},
+{
+"atr": 0.46,
+"conviction": 74.6,
+"direction": "long",
+"id": "TAC|golden_cross|2026-12-21",
+"name": "TransAlta Corporation",
+"setup": "golden_cross",
+"setup_label": "Fresh golden cross",
+"signal_price": 15.4,
+"suggested_on": "2026-12-21",
+"theme": "utilities",
+"theme_label": "Utilities",
+"ticker": "TAC"
+},
+{
+"atr": 2.58,
+"conviction": 73.6,
+"direction": "short",
+"id": "NBTX|momentum_laggard|2026-12-21",
+"name": "Nanobiotix S.A.",
+"setup": "momentum_laggard",
+"setup_label": "Momentum laggard",
+"signal_price": 19.72,
+"suggested_on": "2026-12-21",
+"theme": "biotech",
+"theme_label": "Biotech",
+"ticker": "NBTX"
+},
+{
+"atr": 1.5,
+"conviction": 72.4,
+"direction": "long",
+"id": "IA|golden_cross|2026-12-21",
+"name": "Innovative Solutions and Suppor",
+"setup": "golden_cross",
+"setup_label": "Fresh golden cross",
+"signal_price": 26.66,
+"suggested_on": "2026-12-21",
+"theme": "space_defense",
+"theme_label": "Space, Defense & Aerospace",
+"ticker": "IA"
+},
+{
+"atr": 1.17,
+"conviction": 71.5,
+"direction": "short",
+"id": "SLF|death_cross|2026-12-21",
+"name": "Sun Life Financial Inc.",
+"setup": "death_cross",
+"setup_label": "Fresh death cross",
+"signal_price": 67.84,
+"suggested_on": "2026-12-21",
+"theme": "insurance",
+"theme_label": "Insurance",
+"ticker": "SLF"
+},
+{
+"atr": 11.39,
+"conviction": 71.2,
+"direction": "long",
+"id": "LSCC|breakout_52w|2026-12-21",
+"name": "Lattice Semiconductor Corporation - Common Stock",
+"setup": "breakout_52w",
+"setup_label": "Breakout to 52-week highs",
+"signal_price": 190.08,
+"suggested_on": "2026-12-21",
+"theme": "ai_semis",
+"theme_label": "AI & Semiconductors",
+"ticker": "LSCC"
+},
+{
+"atr": 17.57,
+"conviction": 71.0,
+"direction": "short",
+"id": "CLS|trend_breakdown|2026-12-21",
+"name": "Celestica, Inc. Common Stock",
+"setup": "trend_breakdown",
+"setup_label": "Rally into resistance in a downtrend",
+"signal_price": 243.38,
+"suggested_on": "2026-12-21",
+"theme": "ai_semis",
+"theme_label": "AI & Semiconductors",
+"ticker": "CLS"
+},
+{
+"atr": 0.79,
+"conviction": 71.0,
+"direction": "short",
+"id": "UTG|trend_breakdown|2026-12-21",
+"name": "53270",
+"setup": "trend_breakdown",
+"setup_label": "Rally into resistance in a downtrend",
+"signal_price": 32.82,
+"suggested_on": "2026-12-21",
+"theme": "capital_mkts",
+"theme_label": "Capital Markets & Asset Managers",
+"ticker": "UTG"
+},
+{
+"atr": 0.73,
+"conviction": 70.8,
+"direction": "short",
+"id": "FOR|breakdown_52w|2026-12-21",
+"name": "Forestar Group Inc",
+"setup": "breakdown_52w",
+"setup_label": "Breakdown to 52-week lows",
+"signal_price": 19.08,
+"suggested_on": "2026-12-21",
+"theme": "reits",
+"theme_label": "Real Estate & REITs",
+"ticker": "FOR"
+},
+{
+"atr": 0.46,
+"conviction": 70.4,
+"direction": "short",
+"id": "TSSI|trend_breakdown|2026-12-21",
+"name": "TSS, Inc.",
+"setup": "trend_breakdown",
+"setup_label": "Rally into resistance in a downtrend",
+"signal_price": 5.78,
+"suggested_on": "2026-12-21",
+"theme": "software",
+"theme_label": "Software & SaaS",
+"ticker": "TSSI"
+},
+{
+"atr": 1.18,
+"conviction": 70.0,
+"direction": "long",
+"id": "RCEL|momentum_leader|2026-12-21",
+"name": "Avita Medical, Inc. - Common Stock",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 19.0,
+"suggested_on": "2026-12-21",
+"theme": "medtech",
+"theme_label": "Medical Devices & Diagnostics",
+"ticker": "RCEL"
+},
+{
+"atr": 1.16,
+"conviction": 69.6,
+"direction": "long",
+"id": "CHPT|momentum_leader|2026-12-21",
+"name": "ChargePoint Holdings, Inc. Common Stock",
+"setup": "momentum_leader",
+"setup_label": "Momentum leader",
+"signal_price": 12.88,
+"suggested_on": "2026-12-21",
+"theme": "ev_auto",
+"theme_label": "Autos & EV",
+"ticker": "CHPT"
 }
 ]
