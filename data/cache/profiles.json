@@ -8,12 +8,12 @@
 "ts": 1797472458.8922398
 },
 "AA": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Aluminum",
+"market_cap": 9473879040,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Alcoa Corporation",
+"ts": 1798248659.1251774
 },
 "AAL": {
 "industry": "",
@@ -207,12 +207,12 @@
 "ts": 1789602497.09348
 },
 "ACAD": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Biotechnology",
+"market_cap": 3249184512,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "ACADIA Pharmaceuticals Inc.",
+"ts": 1798248628.3219576
 },
 "ACB": {
 "industry": "Drug Manufacturers - Specialty & Generic",
@@ -232,11 +232,11 @@
 },
 "ACDC": {
 "industry": "Oil & Gas Equipment & Services",
-"market_cap": 622859904,
+"market_cap": 642893376,
 "misses": 0,
 "sector": "Energy",
 "short_name": "ProFrac Holding Corp.",
-"ts": 1794282288.3832464
+"ts": 1798248628.324495
 },
 "ACEL": {
 "industry": "Gambling",
@@ -263,12 +263,12 @@
 "ts": 1787792787.1379192
 },
 "ACGL": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Insurance - Diversified",
+"market_cap": 33633277952,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Arch Capital Group Ltd.",
+"ts": 1798248655.944284
 },
 "ACH": {
 "industry": "Medical Distribution",
@@ -510,11 +510,11 @@
 },
 "ADNT": {
 "industry": "Auto Parts",
-"market_cap": 1219239936,
+"market_cap": 1122609536,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Adient plc",
-"ts": 1794013503.1984196
+"ts": 1798248628.3372664
 },
 "ADP": {
 "industry": "",
@@ -558,11 +558,11 @@
 },
 "ADUR": {
 "industry": "Pollution & Treatment Controls",
-"market_cap": 386395136,
+"market_cap": 279010976,
 "misses": 0,
 "sector": "Industrials",
 "short_name": "Aduro Clean Technologies Inc.",
-"ts": 1794282288.2468145
+"ts": 1798248628.3255687
 },
 "ADUS": {
 "industry": "Medical Care Facilities",
@@ -589,11 +589,11 @@
 },
 "ADX": {
 "industry": "Asset Management",
-"market_cap": 3135671040,
+"market_cap": 2975764224,
 "misses": 0,
 "sector": "Financial Services",
-"short_name": "",
-"ts": 1794282331.0624382
+"short_name": "Adams Diversified Equity Fund I",
+"ts": 1798248628.3594706
 },
 "AEBI": {
 "industry": "Farm & Heavy Construction Machinery",
@@ -780,12 +780,12 @@
 "ts": 1797555436.7388043
 },
 "AG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Silver",
+"market_cap": 5625723392,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "First Majestic Silver Corp.",
+"ts": 1798248658.3127291
 },
 "AGBK": {
 "industry": "Banks - Regional",
@@ -956,12 +956,12 @@
 "ts": 1797555436.7388043
 },
 "AHR": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Healthcare Facilities",
+"market_cap": 15388456960,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "American Healthcare REIT, Inc.",
+"ts": 1798248628.3195484
 },
 "AHRT": {
 "industry": "REIT - Diversified",
@@ -980,12 +980,12 @@
 "ts": 1793148357.670609
 },
 "AI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Software - Infrastructure",
+"market_cap": 782498304,
+"misses": 0,
+"sector": "Technology",
+"short_name": "C3.ai, Inc.",
+"ts": 1798248628.4782674
 },
 "AIFA": {
 "industry": "",
@@ -1178,12 +1178,12 @@
 "ts": 1797472458.8922398
 },
 "ALC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Medical Instruments & Supplies",
+"market_cap": 37869932544,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Alcon Inc.",
+"ts": 1798248659.755623
 },
 "ALCO": {
 "industry": "Farm Products",
@@ -1241,12 +1241,12 @@
 "ts": 1794013500.5096421
 },
 "ALH": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Furnishings, Fixtures & Appliances",
+"market_cap": 5172434944,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Alliance Laundry Holdings Inc.",
+"ts": 1798248628.530365
 },
 "ALHC": {
 "industry": "",
@@ -1265,12 +1265,12 @@
 "ts": 1794282329.4110832
 },
 "ALK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Airlines",
+"market_cap": 4195282176,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Alaska Air Group, Inc.",
+"ts": 1798248628.4814494
 },
 "ALKS": {
 "industry": "",
@@ -1527,12 +1527,12 @@
 "ts": 1785450116.2028046
 },
 "AMCR": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Packaging & Containers",
+"market_cap": 19115792384,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Amcor plc",
+"ts": 1798248658.9095027
 },
 "AMCX": {
 "industry": "",
@@ -1655,12 +1655,12 @@
 "ts": 1797472458.8922398
 },
 "AMPX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Electrical Equipment & Parts",
+"market_cap": 1206876928,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Amprius Technologies, Inc.",
+"ts": 1798248628.47927
 },
 "AMPY": {
 "industry": "Oil & Gas E&P",
@@ -1695,12 +1695,12 @@
 "ts": 1793929533.6728437
 },
 "AMRZ": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Building Materials",
+"market_cap": 24367554560,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Amrize Ltd",
+"ts": 1798248657.1542811
 },
 "AMSC": {
 "industry": "",
@@ -1735,12 +1735,12 @@
 "ts": 1794282322.0149179
 },
 "AMTM": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Engineering & Construction",
+"market_cap": 6103504896,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Amentum Holdings, Inc.",
+"ts": 1798248628.497848
 },
 "AMWL": {
 "industry": "Health Information Services",
@@ -2173,11 +2173,11 @@
 },
 "ARDT": {
 "industry": "Medical Care Facilities",
-"market_cap": 2532626944,
+"market_cap": 2515432704,
 "misses": 0,
 "sector": "Healthcare",
 "short_name": "Ardent Health, Inc.",
-"ts": 1794282288.631565
+"ts": 1798248628.5251272
 },
 "ARDX": {
 "industry": "",
@@ -2244,12 +2244,12 @@
 "ts": 1794013502.0441198
 },
 "ARMK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Business Services",
+"market_cap": 16047910912,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Aramark",
+"ts": 1798248659.5140815
 },
 "ARMP": {
 "industry": "Biotechnology",
@@ -2492,12 +2492,12 @@
 "ts": 1797472540.2477038
 },
 "ASND": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Biotechnology",
+"market_cap": 17423966208,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Ascendis Pharma A/S",
+"ts": 1798248658.674745
 },
 "ASO": {
 "industry": "",
@@ -2548,12 +2548,12 @@
 "ts": 1785969719.6164794
 },
 "ASTE": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Farm & Heavy Construction Machinery",
+"market_cap": 860437568,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Astec Industries, Inc.",
+"ts": 1798248628.635462
 },
 "ASTH": {
 "industry": "Medical Care Facilities",
@@ -2610,12 +2610,12 @@
 "ts": 1785450116.4834898
 },
 "ATEC": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Medical Devices",
+"market_cap": 1251187712,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Alphatec Holdings, Inc.",
+"ts": 1798248628.6350284
 },
 "ATEN": {
 "industry": "",
@@ -2714,12 +2714,12 @@
 "ts": 1794450378.0622544
 },
 "ATO": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Utilities - Regulated Gas",
+"market_cap": 28416673792,
+"misses": 0,
+"sector": "Utilities",
+"short_name": "Atmos Energy Corporation",
+"ts": 1798248656.4082685
 },
 "ATOM": {
 "industry": "Semiconductor Equipment & Materials",
@@ -3265,12 +3265,12 @@
 "ts": 1798162544.6429849
 },
 "BANC": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Regional",
+"market_cap": 2321433600,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Banc of California, Inc.",
+"ts": 1798248628.689271
 },
 "BAND": {
 "industry": "Software - Infrastructure",
@@ -3457,12 +3457,12 @@
 "ts": 1793843005.5147338
 },
 "BBVA": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Diversified",
+"market_cap": 127262457856,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Banco Bilbao Vizcaya Argentaria",
+"ts": 1798248628.6531382
 },
 "BBW": {
 "industry": "",
@@ -3568,12 +3568,12 @@
 "ts": 1794620311.0061893
 },
 "BCO": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Security & Protection Services",
+"market_cap": 5391948288,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Brinks Company (The)",
+"ts": 1798248628.731841
 },
 "BCPC": {
 "industry": "",
@@ -3784,36 +3784,36 @@
 "ts": 1793756185.2306244
 },
 "BFAM": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Personal Services",
+"market_cap": 2270013952,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Bright Horizons Family Solution",
+"ts": 1798248628.6846135
 },
 "BFC": {
 "industry": "Banks - Regional",
-"market_cap": 1663073152,
+"market_cap": 1458450944,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Bank First Corporation",
-"ts": 1794282322.1793122
+"ts": 1798248628.7982352
 },
 "BFH": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Credit Services",
+"market_cap": 3325024768,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Bread Financial Holdings, Inc.",
+"ts": 1798248628.839009
 },
 "BFLY": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Medical Devices",
+"market_cap": 1519183744,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Butterfly Network, Inc.",
+"ts": 1798248628.812323
 },
 "BFS": {
 "industry": "REIT - Retail",
@@ -4079,12 +4079,12 @@
 "ts": 1785450116.9576979
 },
 "BJ": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Discount Stores",
+"market_cap": 12194277376,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "BJ's Wholesale Club Holdings, I",
+"ts": 1798248657.8265128
 },
 "BJRI": {
 "industry": "",
@@ -4151,12 +4151,12 @@
 "ts": 1798076699.0356958
 },
 "BKSY": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Specialty Business Services",
+"market_cap": 731610368,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "BlackSky Technology Inc.",
+"ts": 1798248628.8415663
 },
 "BKT": {
 "industry": "",
@@ -4327,12 +4327,12 @@
 "ts": 1793843000.315084
 },
 "BMA": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Regional",
+"market_cap": 3752190208,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Banco Macro S.A.",
+"ts": 1798248628.8457422
 },
 "BMBL": {
 "industry": "Internet Content & Information",
@@ -4415,12 +4415,12 @@
 "ts": 1794450376.9764614
 },
 "BMRN": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Biotechnology",
+"market_cap": 12328670208,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "BioMarin Pharmaceutical Inc.",
+"ts": 1798248659.3668451
 },
 "BMY": {
 "industry": "",
@@ -4431,12 +4431,12 @@
 "ts": 1797472540.2477038
 },
 "BN": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Asset Management",
+"market_cap": 95047401472,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Brookfield Corporation Ltd.",
+"ts": 1798248659.2899632
 },
 "BNAI": {
 "industry": "Software - Infrastructure",
@@ -4550,12 +4550,12 @@
 "ts": 1793148333.7647066
 },
 "BOOM": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Conglomerates",
+"market_cap": 186922640,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "DMC Global Inc.",
+"ts": 1798248628.944751
 },
 "BOOT": {
 "industry": "",
@@ -4686,12 +4686,12 @@
 "ts": 1797349004.2626219
 },
 "BRK-A": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Insurance - Diversified",
+"market_cap": 1249217216512,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Berkshire Hathaway Inc.",
+"ts": 1798248660.273084
 },
 "BRK-B": {
 "industry": "",
@@ -4718,12 +4718,12 @@
 "ts": 1787003925.9916282
 },
 "BRO": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Insurance Brokers",
+"market_cap": 24611532800,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Brown & Brown, Inc.",
+"ts": 1798248658.5246563
 },
 "BROS": {
 "industry": "",
@@ -4966,12 +4966,12 @@
 "ts": 1794450374.9527915
 },
 "BUD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Beverages - Brewers",
+"market_cap": 148610170880,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "Anheuser-Busch Inbev SA Sponsor",
+"ts": 1798248660.1148415
 },
 "BUI": {
 "industry": "Asset Management",
@@ -5006,12 +5006,12 @@
 "ts": 1798076699.0356958
 },
 "BUSE": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Regional",
+"market_cap": 1993580672,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "First Busey Corporation",
+"ts": 1798248628.9562569
 },
 "BUUU": {
 "industry": "Specialty Business Services",
@@ -5117,12 +5117,12 @@
 "ts": 1794450380.2071695
 },
 "BWXT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Aerospace & Defense",
+"market_cap": 12923735040,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "BWX Technologies, Inc.",
+"ts": 1798248658.9680986
 },
 "BX": {
 "industry": "",
@@ -5300,12 +5300,12 @@
 "ts": 1797907817.8503785
 },
 "CAG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Packaged Foods",
+"market_cap": 6459377664,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "ConAgra Brands, Inc.",
+"ts": 1798248656.409837
 },
 "CAH": {
 "industry": "",
@@ -5333,11 +5333,11 @@
 },
 "CAL": {
 "industry": "Apparel Retail",
-"market_cap": 468232512,
+"market_cap": 318209504,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Caleres, Inc.",
-"ts": 1794282333.3024142
+"ts": 1798248628.9719062
 },
 "CALM": {
 "industry": "Farm Products",
@@ -5405,11 +5405,11 @@
 },
 "CARE": {
 "industry": "Banks - Regional",
-"market_cap": 645700928,
+"market_cap": 564191936,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Carter Bankshares, Inc.",
-"ts": 1794282334.009263
+"ts": 1798248628.9915314
 },
 "CARG": {
 "industry": "",
@@ -5764,11 +5764,11 @@
 },
 "CCS": {
 "industry": "Real Estate - Development",
-"market_cap": 1609426176,
+"market_cap": 1222474240,
 "misses": 0,
 "sector": "Real Estate",
 "short_name": "Century Communities, Inc.",
-"ts": 1794282319.524566
+"ts": 1798248629.002895
 },
 "CCSI": {
 "industry": "Software - Infrastructure",
@@ -5867,12 +5867,12 @@
 "ts": 1787176607.8155153
 },
 "CDW": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Information Technology Services",
+"market_cap": 23471640576,
+"misses": 0,
+"sector": "Technology",
+"short_name": "CDW Corporation",
+"ts": 1798248655.9412236
 },
 "CDZI": {
 "industry": "Pollution & Treatment Controls",
@@ -5939,12 +5939,12 @@
 "ts": 1794282320.913864
 },
 "CENX": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798076620.3526495
+"industry": "Aluminum",
+"market_cap": 2705486848,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Century Aluminum Company",
+"ts": 1798248628.998866
 },
 "CEPF": {
 "industry": "Shell Companies",
@@ -5971,12 +5971,12 @@
 "ts": 1795751100.354614
 },
 "CERT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Health Information Services",
+"market_cap": 1647468800,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Certara, Inc.",
+"ts": 1798248629.1314957
 },
 "CET": {
 "industry": "Asset Management",
@@ -6020,11 +6020,11 @@
 },
 "CFFN": {
 "industry": "Banks - Regional",
-"market_cap": 1061352384,
+"market_cap": 854264832,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Capitol Federal Financial, Inc.",
-"ts": 1794282327.6077442
+"ts": 1798248629.1619291
 },
 "CFG": {
 "industry": "",
@@ -6467,12 +6467,12 @@
 "ts": 1798162544.6429849
 },
 "CLM": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Asset Management",
+"market_cap": 1694932352,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Cornerstone Strategic Value Fd",
+"ts": 1798248629.1740286
 },
 "CLMB": {
 "industry": "Electronics & Computer Distribution",
@@ -6651,12 +6651,12 @@
 "ts": 1794282329.1237175
 },
 "CMPR": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Specialty Business Services",
+"market_cap": 1251620352,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Cimpress PLC",
+"ts": 1798248629.1454613
 },
 "CMPS": {
 "industry": "Medical Care Facilities",
@@ -6731,20 +6731,20 @@
 "ts": 1797349004.2626219
 },
 "CNH": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Farm & Heavy Construction Machinery",
+"market_cap": 14973212672,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "CNH Industrial N.V.",
+"ts": 1798248658.8867476
 },
 "CNI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Railroads",
+"market_cap": 73972989952,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Canadian National Railway Compa",
+"ts": 1798248658.567596
 },
 "CNK": {
 "industry": "",
@@ -7083,12 +7083,12 @@
 "ts": 1785537491.7149925
 },
 "CP": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Railroads",
+"market_cap": 81127981056,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Canadian Pacific Kansas City Li",
+"ts": 1798248658.5985925
 },
 "CPA": {
 "industry": "",
@@ -7107,12 +7107,12 @@
 "ts": 1798162544.6429849
 },
 "CPB": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Packaged Foods",
+"market_cap": 6161805312,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "The Campbell's Company",
+"ts": 1798248659.9067557
 },
 "CPF": {
 "industry": "Banks - Regional",
@@ -7234,12 +7234,12 @@
 "ts": 1794013475.8717132
 },
 "CRBG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Asset Management",
+"market_cap": 14447780864,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Corebridge Financial Inc.",
+"ts": 1798248657.9057164
 },
 "CRBP": {
 "industry": "Biotechnology",
@@ -7267,11 +7267,11 @@
 },
 "CRCT": {
 "industry": "Computer Hardware",
-"market_cap": 1830924032,
+"market_cap": 2207940352,
 "misses": 0,
 "sector": "Technology",
 "short_name": "Cricut, Inc.",
-"ts": 1794282289.1824644
+"ts": 1798248629.2070355
 },
 "CRD-A": {
 "industry": "Insurance Brokers",
@@ -7298,12 +7298,12 @@
 "ts": 1796796165.7181888
 },
 "CRF": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Asset Management",
+"market_cap": 895587008,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "33138",
+"ts": 1798248629.1497898
 },
 "CRGY": {
 "industry": "",
@@ -7520,12 +7520,12 @@
 "ts": 1797472540.2477038
 },
 "CSGP": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Real Estate Services",
+"market_cap": 12939168768,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "CoStar Group, Inc.",
+"ts": 1798248659.2969186
 },
 "CSIQ": {
 "industry": "",
@@ -7536,12 +7536,12 @@
 "ts": 1798076620.3526495
 },
 "CSL": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Building Products & Equipment",
+"market_cap": 15446694912,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Carlisle Companies Incorporated",
+"ts": 1798248658.9624357
 },
 "CSQ": {
 "industry": "Asset Management",
@@ -7617,11 +7617,11 @@
 },
 "CTBI": {
 "industry": "Banks - Regional",
-"market_cap": 1276138880,
+"market_cap": 1106944128,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Community Trust Bancorp, Inc.",
-"ts": 1794282326.0555935
+"ts": 1798248629.2860153
 },
 "CTEV": {
 "industry": "Health Information Services",
@@ -7688,12 +7688,12 @@
 "ts": 1794282324.814534
 },
 "CTRE": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Healthcare Facilities",
+"market_cap": 10270245888,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "CareTrust REIT, Inc.",
+"ts": 1798248659.9751775
 },
 "CTRI": {
 "industry": "",
@@ -7824,12 +7824,12 @@
 "ts": 1793675106.2312331
 },
 "CVE": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Oil & Gas Integrated",
+"market_cap": 48458235904,
+"misses": 0,
+"sector": "Energy",
+"short_name": "Cenovus Energy Inc",
+"ts": 1798248658.6079707
 },
 "CVEO": {
 "industry": "Lodging",
@@ -8071,12 +8071,12 @@
 "ts": 1794013503.761544
 },
 "CYTK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Biotechnology",
+"market_cap": 7029246464,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Cytokinetics, Incorporated",
+"ts": 1798248659.907513
 },
 "CZFS": {
 "industry": "Banks - Regional",
@@ -8160,11 +8160,11 @@
 },
 "DAN": {
 "industry": "Auto Parts",
-"market_cap": 2381996544,
+"market_cap": 2189481472,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Dana Incorporated",
-"ts": 1793756192.17931
+"ts": 1798248629.2990553
 },
 "DAR": {
 "industry": "",
@@ -8256,11 +8256,11 @@
 },
 "DCBO": {
 "industry": "Software - Application",
-"market_cap": 778755776,
+"market_cap": 967575424,
 "misses": 0,
 "sector": "Technology",
 "short_name": "Docebo Inc.",
-"ts": 1794282289.2311413
+"ts": 1798248629.2985122
 },
 "DCH": {
 "industry": "",
@@ -8319,12 +8319,12 @@
 "ts": 1790729197.0700836
 },
 "DD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Chemicals",
+"market_cap": 20127684608,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "DuPont de Nemours, Inc.",
+"ts": 1798248657.1680582
 },
 "DDD": {
 "industry": "Computer Hardware",
@@ -8407,12 +8407,12 @@
 "ts": 1797472540.2477038
 },
 "DEO": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Beverages - Wineries & Distilleries",
+"market_cap": 54781710336,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "Diageo plc",
+"ts": 1798248629.3157778
 },
 "DERM": {
 "industry": "",
@@ -8495,12 +8495,12 @@
 "ts": 1793843001.3411524
 },
 "DGNX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Software - Application",
+"market_cap": 39589232,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Diginex Limited",
+"ts": 1798248629.331034
 },
 "DGP": {
 "industry": "",
@@ -8607,20 +8607,20 @@
 "ts": 1797413736.297494
 },
 "DJCO": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Software - Application",
+"market_cap": 626968192,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Daily Journal Corp. (S.C.)",
+"ts": 1798248629.409656
 },
 "DJP": {
 "industry": "",
 "market_cap": 0,
-"misses": 5,
+"misses": 6,
 "sector": "",
 "short_name": "",
-"ts": 1794360332.804866
+"ts": 1798248628.0460777
 },
 "DJT": {
 "industry": "",
@@ -8799,12 +8799,12 @@
 "ts": 1794282332.1592162
 },
 "DNTH": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Biotechnology",
+"market_cap": 6134415872,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Dianthus Therapeutics, Inc.",
+"ts": 1798248660.0593684
 },
 "DNUT": {
 "industry": "Grocery Stores",
@@ -8879,12 +8879,12 @@
 "ts": 1794013500.7798452
 },
 "DOV": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Industrial Machinery",
+"market_cap": 26094778368,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Dover Corporation",
+"ts": 1798248656.9682276
 },
 "DOW": {
 "industry": "",
@@ -9048,11 +9048,11 @@
 },
 "DSU": {
 "industry": "Asset Management",
-"market_cap": 572033408,
+"market_cap": 544176704,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Blackrock Debt Strategies Fund,",
-"ts": 1794282289.3104584
+"ts": 1798248629.4545896
 },
 "DSX": {
 "industry": "Marine Shipping",
@@ -9078,12 +9078,12 @@
 "ts": 1798076699.0356958
 },
 "DTE": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Utilities - Regulated Electric",
+"market_cap": 28682790912,
+"misses": 0,
+"sector": "Utilities",
+"short_name": "DTE Energy Company",
+"ts": 1798248658.2251
 },
 "DTIL": {
 "industry": "Biotechnology",
@@ -9110,12 +9110,12 @@
 "ts": 1797641515.0044546
 },
 "DUOL": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Software - Application",
+"market_cap": 7973126144,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Duolingo, Inc.",
+"ts": 1798248659.1170053
 },
 "DUOT": {
 "industry": "Software - Application",
@@ -9157,12 +9157,12 @@
 "ts": 1785450775.4716096
 },
 "DX": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798076620.3526495
+"industry": "REIT - Mortgage",
+"market_cap": 2650792704,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Dynex Capital, Inc.",
+"ts": 1798248629.4655972
 },
 "DXC": {
 "industry": "Information Technology Services",
@@ -9285,12 +9285,12 @@
 "ts": 1793756191.3051455
 },
 "EBF": {
-"industry": "",
-"market_cap": 0,
-"misses": 4,
-"sector": "",
-"short_name": "",
-"ts": 1794360332.804866
+"industry": "Specialty Business Services",
+"market_cap": 467872672,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Ennis, Inc.",
+"ts": 1798248629.4696057
 },
 "EBMT": {
 "industry": "Banks - Regional",
@@ -9421,12 +9421,12 @@
 "ts": 1793843007.6592703
 },
 "EDU": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798076620.3526495
+"industry": "Education & Training Services",
+"market_cap": 6946875904,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "New Oriental Education & Techno",
+"ts": 1798248629.483052
 },
 "EE": {
 "industry": "Oil & Gas Midstream",
@@ -9509,12 +9509,12 @@
 "ts": 1794282317.049704
 },
 "EG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Insurance - Reinsurance",
+"market_cap": 14937587712,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Everest Group, Ltd.",
+"ts": 1798248658.039328
 },
 "EGAN": {
 "industry": "",
@@ -9653,12 +9653,12 @@
 "ts": 1793929457.3866737
 },
 "ELAN": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Drug Manufacturers - Specialty & Generic",
+"market_cap": 13465341952,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Elanco Animal Health Incorporat",
+"ts": 1798248658.1076121
 },
 "ELDN": {
 "industry": "Biotechnology",
@@ -9837,12 +9837,12 @@
 "ts": 1798076699.0356958
 },
 "ENB": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Oil & Gas Midstream",
+"market_cap": 109965991936,
+"misses": 0,
+"sector": "Energy",
+"short_name": "Enbridge Inc",
+"ts": 1798248657.6742246
 },
 "ENGS": {
 "industry": "Waste Management",
@@ -9997,12 +9997,12 @@
 "ts": 1794013503.086751
 },
 "EPAM": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Information Technology Services",
+"market_cap": 7992295424,
+"misses": 0,
+"sector": "Technology",
+"short_name": "EPAM Systems, Inc.",
+"ts": 1798248658.9850523
 },
 "EPC": {
 "industry": "Household & Personal Products",
@@ -10077,12 +10077,12 @@
 "ts": 1794282332.1584039
 },
 "EQH": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Asset Management",
+"market_cap": 13640545280,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Equitable Holdings, Inc.",
+"ts": 1798248659.6041043
 },
 "EQIX": {
 "industry": "",
@@ -10173,12 +10173,12 @@
 "ts": 1798162469.1426413
 },
 "ES": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Utilities - Regulated Electric",
+"market_cap": 26484000768,
+"misses": 0,
+"sector": "Utilities",
+"short_name": "Eversource Energy (D/B/A)",
+"ts": 1798248656.6086698
 },
 "ESAB": {
 "industry": "",
@@ -10269,12 +10269,12 @@
 "ts": 1797907817.8503785
 },
 "ESS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Residential",
+"market_cap": 19465453568,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Essex Property Trust, Inc.",
+"ts": 1798248659.2448459
 },
 "ESTA": {
 "industry": "Medical Devices",
@@ -10302,11 +10302,11 @@
 },
 "ETD": {
 "industry": "Furnishings, Fixtures & Appliances",
-"market_cap": 512657824,
+"market_cap": 342780064,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Ethan Allen Interiors Inc.",
-"ts": 1794282326.230096
+"ts": 1798248629.5760245
 },
 "ETG": {
 "industry": "Asset Management",
@@ -10501,12 +10501,12 @@
 "ts": 1798162544.6429849
 },
 "EVRG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Utilities - Regulated Electric",
+"market_cap": 19843106816,
+"misses": 0,
+"sector": "Utilities",
+"short_name": "Evergy, Inc.",
+"ts": 1798248657.1240559
 },
 "EVT": {
 "industry": "Asset Management",
@@ -10541,12 +10541,12 @@
 "ts": 1798076699.0356958
 },
 "EWBC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Banks - Regional",
+"market_cap": 15738736640,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "East West Bancorp, Inc.",
+"ts": 1798248659.6661034
 },
 "EWTX": {
 "industry": "Biotechnology",
@@ -10621,12 +10621,12 @@
 "ts": 1793756185.0543182
 },
 "EXPD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Integrated Freight & Logistics",
+"market_cap": 26197846016,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Expeditors International of Was",
+"ts": 1798248656.2567008
 },
 "EXPE": {
 "industry": "",
@@ -10645,12 +10645,12 @@
 "ts": 1798076620.3526495
 },
 "EXR": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Industrial",
+"market_cap": 34714656768,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Extra Space Storage Inc",
+"ts": 1798248657.2810388
 },
 "EXTR": {
 "industry": "",
@@ -10868,11 +10868,11 @@
 },
 "FCBC": {
 "industry": "Banks - Regional",
-"market_cap": 866358080,
+"market_cap": 701598720,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "First Community Bankshares, Inc",
-"ts": 1794282332.5283928
+"ts": 1798248629.6050591
 },
 "FCCO": {
 "industry": "Banks - Regional",
@@ -10915,12 +10915,12 @@
 "ts": 1798076620.3526495
 },
 "FCNCA": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Banks - Regional",
+"market_cap": 22000779264,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "First Citizens BancShares, Inc.",
+"ts": 1798248658.4319186
 },
 "FCPT": {
 "industry": "REIT - Retail",
@@ -10987,12 +10987,12 @@
 "ts": 1794282323.390796
 },
 "FDS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Financial Data & Stock Exchanges",
+"market_cap": 10944766976,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "FactSet Research Systems Inc.",
+"ts": 1798248658.5829363
 },
 "FDUS": {
 "industry": "Asset Management",
@@ -11011,20 +11011,20 @@
 "ts": 1798076699.0356958
 },
 "FE": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Utilities - Regulated Electric",
+"market_cap": 26803431424,
+"misses": 0,
+"sector": "Utilities",
+"short_name": "FirstEnergy Corp.",
+"ts": 1798248656.6109269
 },
 "FEAM": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Specialty Chemicals",
+"market_cap": 197050448,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "5E Advanced Materials, Inc.",
+"ts": 1798248629.6492372
 },
 "FEIM": {
 "industry": "",
@@ -11178,12 +11178,12 @@
 "ts": 1793756190.8167112
 },
 "FHN": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Banks - Regional",
+"market_cap": 9666833408,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "First Horizon Corporation",
+"ts": 1798248658.450582
 },
 "FHTX": {
 "industry": "Biotechnology",
@@ -11194,12 +11194,12 @@
 "ts": 1790294688.3622944
 },
 "FIBK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Regional",
+"market_cap": 2897786112,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "First Interstate BancSystem, In",
+"ts": 1798248629.6305575
 },
 "FICO": {
 "industry": "",
@@ -11225,20 +11225,20 @@
 "ts": 1798162544.6429849
 },
 "FIGR": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Capital Markets",
+"market_cap": 6066982912,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Figure Technology Solutions, In",
+"ts": 1798248659.8137715
 },
 "FIGS": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Apparel Manufacturing",
+"market_cap": 3821035520,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "FIGS, Inc.",
+"ts": 1798248629.6631362
 },
 "FINS": {
 "industry": "Asset Management",
@@ -11329,12 +11329,12 @@
 "ts": 1794013476.1489718
 },
 "FLD": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Capital Markets",
+"market_cap": 22482670,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Fold Holdings, Inc.",
+"ts": 1798248629.655585
 },
 "FLEX": {
 "industry": "",
@@ -11370,11 +11370,11 @@
 },
 "FLNG": {
 "industry": "Oil & Gas Midstream",
-"market_cap": 1408565504,
+"market_cap": 1158117760,
 "misses": 0,
 "sector": "Energy",
 "short_name": "FLEX LNG Ltd.",
-"ts": 1794282321.5382426
+"ts": 1798248629.7783153
 },
 "FLO": {
 "industry": "",
@@ -11521,12 +11521,12 @@
 "ts": 1798162544.6429849
 },
 "FNF": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Insurance - Specialty",
+"market_cap": 11650295808,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Fidelity National Financial, In",
+"ts": 1798248658.4633312
 },
 "FNGD": {
 "industry": "",
@@ -11546,11 +11546,11 @@
 },
 "FNKO": {
 "industry": "Leisure",
-"market_cap": 401497504,
+"market_cap": 405723776,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Funko, Inc.",
-"ts": 1794282330.8395715
+"ts": 1798248629.8147252
 },
 "FNLC": {
 "industry": "Banks - Regional",
@@ -11569,12 +11569,12 @@
 "ts": 1794620310.5927787
 },
 "FNV": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Gold",
+"market_cap": 49492463616,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Franco-Nevada Corporation",
+"ts": 1798248658.2557998
 },
 "FNWD": {
 "industry": "",
@@ -11626,11 +11626,11 @@
 },
 "FOSL": {
 "industry": "Footwear & Accessories",
-"market_cap": 476652736,
+"market_cap": 475465408,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Fossil Group, Inc.",
-"ts": 1794282289.5787988
+"ts": 1798248629.7904556
 },
 "FOUR": {
 "industry": "Software - Infrastructure",
@@ -11906,11 +11906,11 @@
 },
 "FSUN": {
 "industry": "Banks - Regional",
-"market_cap": 1791680256,
+"market_cap": 1483256320,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "FirstSun Capital Bancorp",
-"ts": 1794282320.2486582
+"ts": 1798248629.8520448
 },
 "FSV": {
 "industry": "",
@@ -11969,12 +11969,12 @@
 "ts": 1794620311.8539114
 },
 "FTI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Oil & Gas Equipment & Services",
+"market_cap": 24270977024,
+"misses": 0,
+"sector": "Energy",
+"short_name": "TechnipFMC plc",
+"ts": 1798248656.298238
 },
 "FTK": {
 "industry": "Oil & Gas Equipment & Services",
@@ -12009,12 +12009,12 @@
 "ts": 1793756189.473768
 },
 "FTV": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Scientific & Technical Instruments",
+"market_cap": 19361771520,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Fortive Corporation",
+"ts": 1798248658.7417834
 },
 "FTW": {
 "industry": "Oil & Gas E&P",
@@ -12057,12 +12057,12 @@
 "ts": 1793929533.6728437
 },
 "FUN": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1797555436.7388043
+"industry": "Leisure",
+"market_cap": 980128128,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Six Flags Entertainment Corpora",
+"ts": 1798248629.8162916
 },
 "FUNC": {
 "industry": "Banks - Regional",
@@ -12114,19 +12114,19 @@
 },
 "FWONA": {
 "industry": "Entertainment",
-"market_cap": 25324064768,
+"market_cap": 27617044480,
 "misses": 0,
 "sector": "Communication Services",
 "short_name": "Liberty Media Corporation - Ser",
-"ts": 1794013502.6098917
+"ts": 1798248629.829144
 },
 "FWONK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Entertainment",
+"market_cap": 28678649856,
+"misses": 0,
+"sector": "Communication Services",
+"short_name": "Liberty Media Corporation - Ser",
+"ts": 1798248656.261929
 },
 "FWRD": {
 "industry": "Integrated Freight & Logistics",
@@ -12618,11 +12618,11 @@
 },
 "GILT": {
 "industry": "Communication Equipment",
-"market_cap": 583884800,
+"market_cap": 394391840,
 "misses": 0,
 "sector": "Technology",
 "short_name": "Gilat Satellite Networks Ltd.",
-"ts": 1794282289.7816439
+"ts": 1798248629.9317534
 },
 "GIS": {
 "industry": "",
@@ -12721,12 +12721,12 @@
 "ts": 1790294676.3026729
 },
 "GLPI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Specialty",
+"market_cap": 11290238976,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Gaming and Leisure Properties, ",
+"ts": 1798248629.9525616
 },
 "GLRE": {
 "industry": "Insurance - Reinsurance",
@@ -12841,12 +12841,12 @@
 "ts": 1785883472.8555026
 },
 "GNRC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Industrial Machinery",
+"market_cap": 14130810880,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Generac Holdlings Inc.",
+"ts": 1798248657.156302
 },
 "GNTX": {
 "industry": "",
@@ -12906,11 +12906,11 @@
 },
 "GOOD": {
 "industry": "REIT - Diversified",
-"market_cap": 501004704,
+"market_cap": 433632416,
 "misses": 0,
 "sector": "Real Estate",
 "short_name": "Gladstone Commercial Corporatio",
-"ts": 1794282331.1920402
+"ts": 1798248629.9635286
 },
 "GOOG": {
 "industry": "",
@@ -12946,11 +12946,11 @@
 },
 "GOSS": {
 "industry": "Biotechnology",
-"market_cap": 65108984,
+"market_cap": 60307604,
 "misses": 0,
 "sector": "Healthcare",
 "short_name": "Gossamer Bio, Inc.",
-"ts": 1794282289.8772655
+"ts": 1798248629.9705174
 },
 "GOVX": {
 "industry": "",
@@ -12977,20 +12977,20 @@
 "ts": 1794535445.7157924
 },
 "GPC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Auto Parts",
+"market_cap": 16476209152,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Genuine Parts Company",
+"ts": 1798248658.4992712
 },
 "GPGI": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Metal Fabrication",
+"market_cap": 4942827008,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "GPGI, Inc.",
+"ts": 1798248630.031993
 },
 "GPI": {
 "industry": "Auto & Truck Dealerships",
@@ -13034,11 +13034,11 @@
 },
 "GPRK": {
 "industry": "Oil & Gas E&P",
-"market_cap": 1007418880,
+"market_cap": 828631424,
 "misses": 0,
 "sector": "Energy",
 "short_name": "Geopark Ltd",
-"ts": 1794282328.747276
+"ts": 1798248630.005335
 },
 "GRAB": {
 "industry": "Software - Application",
@@ -13097,12 +13097,12 @@
 "ts": 1798162544.6429849
 },
 "GRND": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798076620.3526495
+"industry": "Software - Application",
+"market_cap": 3234150400,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Grindr Inc.",
+"ts": 1798248630.083735
 },
 "GRNQ": {
 "industry": "Consulting Services",
@@ -13130,11 +13130,11 @@
 },
 "GRPN": {
 "industry": "Internet Content & Information",
-"market_cap": 660811072,
+"market_cap": 545684672,
 "misses": 0,
 "sector": "Communication Services",
 "short_name": "Groupon, Inc.",
-"ts": 1794282319.5749002
+"ts": 1798248630.1155033
 },
 "GRRR": {
 "industry": "Software - Infrastructure",
@@ -13217,12 +13217,12 @@
 "ts": 1794620286.6446457
 },
 "GT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798076620.3526495
+"industry": "Auto Parts",
+"market_cap": 898411712,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "The Goodyear Tire & Rubber Comp",
+"ts": 1798248630.1131775
 },
 "GTBP": {
 "industry": "Biotechnology",
@@ -13329,12 +13329,12 @@
 "ts": 1793675146.3336084
 },
 "GWRE": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Software - Application",
+"market_cap": 10991618048,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Guidewire Software, Inc.",
+"ts": 1798248656.255531
 },
 "GWRS": {
 "industry": "Utilities - Regulated Water",
@@ -13609,12 +13609,12 @@
 "ts": 1797555436.7388043
 },
 "HEI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Aerospace & Defense",
+"market_cap": 48675459072,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Heico Corporation",
+"ts": 1798248657.4766645
 },
 "HEI-A": {
 "industry": "",
@@ -13721,12 +13721,12 @@
 "ts": 1794282327.189724
 },
 "HIG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Insurance - Diversified",
+"market_cap": 34571202560,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "The Hartford Insurance Group, I",
+"ts": 1798248656.0977573
 },
 "HII": {
 "industry": "",
@@ -13913,12 +13913,12 @@
 "ts": 1793843000.27087
 },
 "HNRG": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Utilities - Independent Power Producers",
+"market_cap": 473338336,
+"misses": 0,
+"sector": "Utilities",
+"short_name": "Hallador Energy Company",
+"ts": 1798248630.1299436
 },
 "HNST": {
 "industry": "Household & Personal Products",
@@ -13978,11 +13978,11 @@
 },
 "HOPE": {
 "industry": "Banks - Regional",
-"market_cap": 1706852480,
+"market_cap": 1365737472,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Hope Bancorp, Inc.",
-"ts": 1794282318.7364414
+"ts": 1798248630.159752
 },
 "HOS": {
 "industry": "",
@@ -14002,11 +14002,11 @@
 },
 "HOV": {
 "industry": "Residential Construction",
-"market_cap": 627993600,
+"market_cap": 310335104,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Hovnanian Enterprises, Inc.",
-"ts": 1794282322.3102822
+"ts": 1798248630.1870935
 },
 "HP": {
 "industry": "Oil & Gas Drilling",
@@ -14097,12 +14097,12 @@
 "ts": 1793675142.810818
 },
 "HRL": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Packaged Foods",
+"market_cap": 10308619264,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "Hormel Foods Corporation",
+"ts": 1798248659.204551
 },
 "HRMY": {
 "industry": "Biotechnology",
@@ -14137,12 +14137,12 @@
 "ts": 1794450379.0022144
 },
 "HSBC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Banks - Diversified",
+"market_cap": 267646615552,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "HSBC Holdings, plc.",
+"ts": 1798248660.1346216
 },
 "HSCS": {
 "industry": "",
@@ -14169,12 +14169,12 @@
 "ts": 1798162544.6429849
 },
 "HST": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Hotel & Motel",
+"market_cap": 16662345728,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Host Hotels & Resorts, Inc.",
+"ts": 1798248657.593032
 },
 "HSTM": {
 "industry": "Health Information Services",
@@ -14401,12 +14401,12 @@
 "ts": 1794360332.804866
 },
 "HYMC": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Gold",
+"market_cap": 1594370688,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Hycroft Mining Holding Corporat",
+"ts": 1798248630.2472801
 },
 "HYNE": {
 "industry": "",
@@ -14665,20 +14665,20 @@
 "ts": 1798076620.3526495
 },
 "IEX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Industrial Machinery",
+"market_cap": 16998447104,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "IDEX Corporation",
+"ts": 1798248659.0626318
 },
 "IFF": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Chemicals",
+"market_cap": 19733338112,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "International Flavors & Fragran",
+"ts": 1798248659.278208
 },
 "IFN": {
 "industry": "Asset Management",
@@ -14850,11 +14850,11 @@
 },
 "IMMX": {
 "industry": "Biotechnology",
-"market_cap": 710478272,
+"market_cap": 517122848,
 "misses": 0,
 "sector": "Healthcare",
 "short_name": "Immix Biopharma, Inc.",
-"ts": 1794282325.3408597
+"ts": 1798248630.2805958
 },
 "IMNM": {
 "industry": "",
@@ -14945,20 +14945,20 @@
 "ts": 1793843000.9483352
 },
 "INCY": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Biotechnology",
+"market_cap": 23428507648,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Incyte Corporation",
+"ts": 1798248656.839977
 },
 "INDB": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Regional",
+"market_cap": 3267619072,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Independent Bank Corp.",
+"ts": 1798248630.2781055
 },
 "INDI": {
 "industry": "Semiconductors",
@@ -15233,12 +15233,12 @@
 "ts": 1794013502.5989466
 },
 "IOT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Software - Infrastructure",
+"market_cap": 25344739328,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Samsara Inc.",
+"ts": 1798248656.5959394
 },
 "IOTR": {
 "industry": "Telecom Services",
@@ -15345,12 +15345,12 @@
 "ts": 1798076699.0356958
 },
 "IRD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Biotechnology",
+"market_cap": 577992960,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Opus Genetics, Inc.",
+"ts": 1798248630.2864487
 },
 "IRDM": {
 "industry": "Telecom Services",
@@ -15377,12 +15377,12 @@
 "ts": 1795836466.318756
 },
 "IRM": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Specialty",
+"market_cap": 34417672192,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Iron Mountain Incorporated (Del",
+"ts": 1798248657.0339565
 },
 "IRMD": {
 "industry": "Medical Devices",
@@ -15418,11 +15418,11 @@
 },
 "IRWD": {
 "industry": "Drug Manufacturers - Specialty & Generic",
-"market_cap": 774777472,
+"market_cap": 1049591808,
 "misses": 0,
 "sector": "Healthcare",
 "short_name": "Ironwood Pharmaceuticals, Inc.",
-"ts": 1794282329.9510162
+"ts": 1798248630.3177562
 },
 "ISBA": {
 "industry": "Banks - Regional",
@@ -15465,12 +15465,12 @@
 "ts": 1794450378.7045913
 },
 "IT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Information Technology Services",
+"market_cap": 11055006720,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Gartner, Inc.",
+"ts": 1798248659.4465854
 },
 "ITGR": {
 "industry": "Medical Devices",
@@ -15505,12 +15505,12 @@
 "ts": 1794450375.2540014
 },
 "ITT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Industrial Machinery",
+"market_cap": 20670316544,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "ITT Inc.",
+"ts": 1798248656.1023486
 },
 "ITW": {
 "industry": "",
@@ -15545,12 +15545,12 @@
 "ts": 1794013503.1675751
 },
 "IVZ": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Asset Management",
+"market_cap": 12438668288,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Invesco Ltd",
+"ts": 1798248659.3594406
 },
 "J": {
 "industry": "",
@@ -15594,19 +15594,19 @@
 },
 "JANX": {
 "industry": "Biotechnology",
-"market_cap": 780700416,
+"market_cap": 610610432,
 "misses": 0,
 "sector": "Healthcare",
 "short_name": "Janux Therapeutics, Inc.",
-"ts": 1794282321.0613182
+"ts": 1798248630.3557806
 },
 "JAZZ": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Biotechnology",
+"market_cap": 15420778496,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Jazz Pharmaceuticals plc",
+"ts": 1798248658.8301947
 },
 "JBDI": {
 "industry": "",
@@ -15665,12 +15665,12 @@
 "ts": 1797907817.8503785
 },
 "JBS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Packaged Foods",
+"market_cap": 45524795392,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "JBS N.V.",
+"ts": 1798248659.203005
 },
 "JBSS": {
 "industry": "",
@@ -15760,12 +15760,12 @@
 "ts": 1795229007.403236
 },
 "JHX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Building Materials",
+"market_cap": 14291247104,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "James Hardie Industries plc.",
+"ts": 1798248657.7988079
 },
 "JILL": {
 "industry": "Apparel Retail",
@@ -15784,12 +15784,12 @@
 "ts": 1794013503.5306332
 },
 "JKHY": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Information Technology Services",
+"market_cap": 11055452160,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Jack Henry & Associates, Inc.",
+"ts": 1798248657.489703
 },
 "JLHL": {
 "industry": "Building Products & Equipment",
@@ -15800,12 +15800,12 @@
 "ts": 1794450380.1446002
 },
 "JLL": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Real Estate Services",
+"market_cap": 16239910912,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Jones Lang LaSalle Incorporated",
+"ts": 1798248658.2726288
 },
 "JMSB": {
 "industry": "",
@@ -16111,12 +16111,12 @@
 "ts": 1794013500.9206057
 },
 "KGC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Gold",
+"market_cap": 22004148224,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Kinross Gold Corporation",
+"ts": 1798248659.8661466
 },
 "KGEI": {
 "industry": "Oil & Gas E&P",
@@ -16159,12 +16159,12 @@
 "ts": 1787003925.8304236
 },
 "KIM": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Retail",
+"market_cap": 16638795776,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Kimco Realty Corporation (HC)",
+"ts": 1798248657.8073256
 },
 "KINS": {
 "industry": "Insurance - Property & Casualty",
@@ -16214,12 +16214,12 @@
 "ts": 1785450777.3302236
 },
 "KLIC": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798076620.3526495
+"industry": "Semiconductor Equipment & Materials",
+"market_cap": 2972536320,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Kulicke and Soffa Industries, I",
+"ts": 1798248630.4003255
 },
 "KLRS": {
 "industry": "Biotechnology",
@@ -16278,12 +16278,12 @@
 "ts": 1794282319.8646202
 },
 "KMX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Auto & Truck Dealerships",
+"market_cap": 8540262912,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "CarMax Inc",
+"ts": 1798248659.4543915
 },
 "KN": {
 "industry": "Electronic Components",
@@ -16326,20 +16326,20 @@
 "ts": 1798162544.6429849
 },
 "KNTK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Oil & Gas Midstream",
+"market_cap": 10185758720,
+"misses": 0,
+"sector": "Energy",
+"short_name": "Kinetik Holdings Inc.",
+"ts": 1798248659.7580943
 },
 "KNX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Trucking",
+"market_cap": 9615237120,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Knight-Swift Transportation Hol",
+"ts": 1798248659.9802184
 },
 "KO": {
 "industry": "",
@@ -16455,11 +16455,11 @@
 },
 "KRNT": {
 "industry": "Specialty Industrial Machinery",
-"market_cap": 767812608,
+"market_cap": 640201856,
 "misses": 0,
 "sector": "Industrials",
 "short_name": "Kornit Digital Ltd.",
-"ts": 1794282333.604342
+"ts": 1798248630.4899771
 },
 "KRNY": {
 "industry": "Banks - Regional",
@@ -16804,12 +16804,12 @@
 "ts": 1785450777.4867818
 },
 "LBRT": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Oil & Gas Equipment & Services",
+"market_cap": 2209611776,
+"misses": 0,
+"sector": "Energy",
+"short_name": "Liberty Energy Inc.",
+"ts": 1798248630.4310846
 },
 "LBRX": {
 "industry": "Biotechnology",
@@ -16876,12 +16876,12 @@
 "ts": 1798076699.0356958
 },
 "LE": {
-"industry": "",
-"market_cap": 0,
-"misses": 4,
-"sector": "",
-"short_name": "",
-"ts": 1794360332.804866
+"industry": "Apparel Retail",
+"market_cap": 208546592,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Lands' End, Inc.",
+"ts": 1798248630.4405506
 },
 "LEA": {
 "industry": "Auto Parts",
@@ -16925,11 +16925,11 @@
 },
 "LEN-B": {
 "industry": "Residential Construction",
-"market_cap": 21337272320,
+"market_cap": 14435786752,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Lennar Corporation",
-"ts": 1794282326.7022796
+"ts": 1798248630.4777575
 },
 "LENZ": {
 "industry": "Biotechnology",
@@ -16988,12 +16988,12 @@
 "ts": 1789430601.4231675
 },
 "LFST": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Medical Care Facilities",
+"market_cap": 5630226944,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "LifeStance Health Group, Inc.",
+"ts": 1798248660.1321363
 },
 "LFUS": {
 "industry": "Electronic Components",
@@ -17092,12 +17092,12 @@
 "ts": 1798076620.3526495
 },
 "LILA": {
-"industry": "",
-"market_cap": 0,
-"misses": 4,
-"sector": "",
-"short_name": "",
-"ts": 1794360332.804866
+"industry": "Telecom Services",
+"market_cap": 1985958016,
+"misses": 0,
+"sector": "Communication Services",
+"short_name": "Liberty Latin America Ltd.",
+"ts": 1798248630.5112882
 },
 "LILAK": {
 "industry": "Telecom Services",
@@ -17180,12 +17180,12 @@
 "ts": 1794282321.6934707
 },
 "LKQ": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Auto Parts",
+"market_cap": 4861187072,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "LKQ Corporation",
+"ts": 1798248630.5991457
 },
 "LLY": {
 "industry": "",
@@ -17228,12 +17228,12 @@
 "ts": 1797555436.7388043
 },
 "LMND": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Insurance - Property & Casualty",
+"market_cap": 3377884672,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Lemonade, Inc.",
+"ts": 1798248630.5880783
 },
 "LMNR": {
 "industry": "",
@@ -17292,12 +17292,12 @@
 "ts": 1787003926.3281674
 },
 "LNT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Utilities - Regulated Electric",
+"market_cap": 18495078400,
+"misses": 0,
+"sector": "Utilities",
+"short_name": "Alliant Energy Corporation",
+"ts": 1798248657.959227
 },
 "LNTH": {
 "industry": "Drug Manufacturers - Specialty & Generic",
@@ -17317,11 +17317,11 @@
 },
 "LOB": {
 "industry": "Banks - Regional",
-"market_cap": 1606529408,
+"market_cap": 1311566208,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Live Oak Bancshares, Inc.",
-"ts": 1794282325.1230004
+"ts": 1798248630.597025
 },
 "LOCO": {
 "industry": "Restaurants",
@@ -17483,12 +17483,12 @@
 "ts": 1793756185.1709378
 },
 "LSAK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Software - Infrastructure",
+"market_cap": 320193472,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Lesaka Technologies, Inc.",
+"ts": 1798248630.635076
 },
 "LSBK": {
 "industry": "",
@@ -17683,20 +17683,20 @@
 "ts": 1797555436.7388043
 },
 "LYFT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Software - Application",
+"market_cap": 6129477120,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Lyft, Inc.",
+"ts": 1798248657.9737437
 },
 "LYTS": {
 "industry": "Business Equipment & Supplies",
-"market_cap": 627092160,
+"market_cap": 518027200,
 "misses": 0,
 "sector": "Industrials",
 "short_name": "LSI Industries Inc.",
-"ts": 1794282331.0537794
+"ts": 1798248630.652348
 },
 "LYV": {
 "industry": "",
@@ -17731,12 +17731,12 @@
 "ts": 1794620310.5856664
 },
 "M": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Department Stores",
+"market_cap": 4667177984,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Macy's Inc",
+"ts": 1798248657.324843
 },
 "MA": {
 "industry": "",
@@ -17747,20 +17747,20 @@
 "ts": 1797472458.8922398
 },
 "MAA": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Residential",
+"market_cap": 14691773440,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Mid-America Apartment Communiti",
+"ts": 1798248657.9967184
 },
 "MAAS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Information Technology Services",
+"market_cap": 10744866816,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Maase Inc.",
+"ts": 1798248630.6642632
 },
 "MAC": {
 "industry": "REIT - Retail",
@@ -17796,11 +17796,11 @@
 },
 "MAMA": {
 "industry": "Packaged Foods",
-"market_cap": 650635072,
+"market_cap": 465898464,
 "misses": 0,
 "sector": "Consumer Defensive",
 "short_name": "Mama's Creations, Inc.",
-"ts": 1794282329.4118743
+"ts": 1798248630.754078
 },
 "MAN": {
 "industry": "Staffing & Employment Services",
@@ -17851,12 +17851,12 @@
 "ts": 1797472458.8922398
 },
 "MAS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Building Products & Equipment",
+"market_cap": 14962738176,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Masco Corporation",
+"ts": 1798248656.9809077
 },
 "MASS": {
 "industry": "",
@@ -17883,12 +17883,12 @@
 "ts": 1793843007.197348
 },
 "MATW": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798076620.3526495
+"industry": "Conglomerates",
+"market_cap": 592113856,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Matthews International Corporat",
+"ts": 1798248630.7808552
 },
 "MATX": {
 "industry": "Marine Shipping",
@@ -17931,20 +17931,20 @@
 "ts": 1798162469.1426413
 },
 "MBI": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1797555436.7388043
+"industry": "Insurance - Specialty",
+"market_cap": 214277104,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "MBIA Inc.",
+"ts": 1798248630.7603495
 },
 "MBIN": {
 "industry": "Banks - Regional",
-"market_cap": 2453675264,
+"market_cap": 2012188288,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Merchants Bancorp",
-"ts": 1794282329.650321
+"ts": 1798248630.7879121
 },
 "MBLY": {
 "industry": "",
@@ -17956,11 +17956,11 @@
 },
 "MBUU": {
 "industry": "Recreational Vehicles",
-"market_cap": 415864064,
+"market_cap": 397193408,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Malibu Boats, Inc.",
-"ts": 1794282330.8476613
+"ts": 1798248630.806244
 },
 "MBWM": {
 "industry": "Banks - Regional",
@@ -18164,11 +18164,11 @@
 },
 "MDXG": {
 "industry": "Biotechnology",
-"market_cap": 484472928,
+"market_cap": 491769216,
 "misses": 0,
 "sector": "Healthcare",
 "short_name": "MiMedx Group, Inc",
-"ts": 1794282331.3293924
+"ts": 1798248630.8216555
 },
 "MEC": {
 "industry": "",
@@ -18212,11 +18212,11 @@
 },
 "MEI": {
 "industry": "Electronic Components",
-"market_cap": 432374496,
+"market_cap": 281263424,
 "misses": 0,
 "sector": "Technology",
 "short_name": "Methode Electronics, Inc.",
-"ts": 1794282326.537607
+"ts": 1798248630.9348
 },
 "MELI": {
 "industry": "",
@@ -18300,11 +18300,11 @@
 },
 "MFIC": {
 "industry": "Asset Management",
-"market_cap": 845966912,
+"market_cap": 815488960,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "MidCap Financial Investment Cor",
-"ts": 1794282321.0896814
+"ts": 1798248630.916615
 },
 "MFM": {
 "industry": "Asset Management",
@@ -18508,11 +18508,11 @@
 },
 "MITT": {
 "industry": "REIT - Mortgage",
-"market_cap": 145023856,
+"market_cap": 138663152,
 "misses": 0,
 "sector": "Real Estate",
 "short_name": "TPG Mortgage Investment Trust, ",
-"ts": 1794282290.5316708
+"ts": 1798248630.9284694
 },
 "MIY": {
 "industry": "Asset Management",
@@ -18740,11 +18740,11 @@
 },
 "MNRO": {
 "industry": "Auto Parts",
-"market_cap": 348981984,
+"market_cap": 233542240,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Monro, Inc.",
-"ts": 1794282322.4977157
+"ts": 1798248630.9437895
 },
 "MNST": {
 "industry": "",
@@ -18795,20 +18795,20 @@
 "ts": 1787176582.744002
 },
 "MOG-A": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Aerospace & Defense",
+"market_cap": 11357203456,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Moog Inc.",
+"ts": 1798248658.191538
 },
 "MOH": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Healthcare Plans",
+"market_cap": 11947014144,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Molina Healthcare Inc",
+"ts": 1798248660.2166948
 },
 "MORN": {
 "industry": "",
@@ -19195,20 +19195,20 @@
 "ts": 1794450377.6133192
 },
 "MTB": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Banks - Regional",
+"market_cap": 27549452288,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "M&T Bank Corporation",
+"ts": 1798248656.4109466
 },
 "MTCH": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Internet Content & Information",
+"market_cap": 9847475200,
+"misses": 0,
+"sector": "Communication Services",
+"short_name": "Match Group, Inc.",
+"ts": 1798248659.6512802
 },
 "MTD": {
 "industry": "",
@@ -19339,12 +19339,12 @@
 "ts": 1794282332.4940765
 },
 "MUFG": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Diversified",
+"market_cap": 214055206912,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Mitsubishi UFJ Financial Group,",
+"ts": 1798248630.9896615
 },
 "MUJ": {
 "industry": "Asset Management",
@@ -19363,20 +19363,20 @@
 "ts": 1798162469.1426413
 },
 "MUSA": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Retail",
+"market_cap": 8794928128,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Murphy USA Inc.",
+"ts": 1798248660.0638592
 },
 "MUX": {
 "industry": "Other Precious Metals & Mining",
-"market_cap": 969581632,
+"market_cap": 648043584,
 "misses": 0,
 "sector": "Basic Materials",
 "short_name": "McEwen Inc.",
-"ts": 1794282321.2193549
+"ts": 1798248630.9743142
 },
 "MVBF": {
 "industry": "Banks - Regional",
@@ -19644,11 +19644,11 @@
 },
 "NBHC": {
 "industry": "Banks - Regional",
-"market_cap": 1638577792,
+"market_cap": 1360994816,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "National Bank Holdings Corporat",
-"ts": 1794282319.1723828
+"ts": 1798248631.073757
 },
 "NBIS": {
 "industry": "",
@@ -19803,12 +19803,12 @@
 "ts": 1793843008.1599073
 },
 "NDSN": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Industrial Machinery",
+"market_cap": 18096791552,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Nordson Corporation",
+"ts": 1798248660.220456
 },
 "NE": {
 "industry": "Oil & Gas Drilling",
@@ -20075,12 +20075,12 @@
 "ts": 1794535445.4068544
 },
 "NI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Utilities - Regulated Gas",
+"market_cap": 20937537536,
+"misses": 0,
+"sector": "Utilities",
+"short_name": "NiSource Inc",
+"ts": 1798248656.3276308
 },
 "NIC": {
 "industry": "Banks - Regional",
@@ -20243,12 +20243,12 @@
 "ts": 1794620312.0538
 },
 "NMRK": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1797907817.8503785
+"industry": "Real Estate Services",
+"market_cap": 2617860864,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Newmark Group, Inc.",
+"ts": 1798248631.0810258
 },
 "NMZ": {
 "industry": "Asset Management",
@@ -20611,12 +20611,12 @@
 "ts": 1793756188.1668055
 },
 "NTNX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Software - Infrastructure",
+"market_cap": 13705858048,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Nutanix, Inc.",
+"ts": 1798248658.153328
 },
 "NTR": {
 "industry": "",
@@ -20763,12 +20763,12 @@
 "ts": 1794450377.3311524
 },
 "NVAX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Biotechnology",
+"market_cap": 1263969024,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Novavax, Inc.",
+"ts": 1798248631.0943131
 },
 "NVCR": {
 "industry": "Medical Devices",
@@ -20900,11 +20900,11 @@
 },
 "NWCL": {
 "industry": "Specialty Industrial Machinery",
-"market_cap": 1396413312,
+"market_cap": 970102016,
 "misses": 0,
 "sector": "Industrials",
 "short_name": "newcleo plc",
-"ts": 1794282290.6351757
+"ts": 1798248631.1630213
 },
 "NWE": {
 "industry": "Utilities - Regulated Electric",
@@ -20964,11 +20964,11 @@
 },
 "NX": {
 "industry": "Building Products & Equipment",
-"market_cap": 1002219200,
+"market_cap": 713461120,
 "misses": 0,
 "sector": "Industrials",
 "short_name": "Quanex Building Products Corpor",
-"ts": 1794282329.7090518
+"ts": 1798248631.1582525
 },
 "NXDT": {
 "industry": "REIT - Diversified",
@@ -21051,12 +21051,12 @@
 "ts": 1798162469.1426413
 },
 "NXT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Solar",
+"market_cap": 11432515584,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Nextpower Inc.",
+"ts": 1798248659.4348772
 },
 "NXTC": {
 "industry": "Biotechnology",
@@ -21082,12 +21082,12 @@
 "ts": 1794971147.9818938
 },
 "NYT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Publishing",
+"market_cap": 12651711488,
+"misses": 0,
+"sector": "Communication Services",
+"short_name": "New York Times Company (The)",
+"ts": 1798248659.6765952
 },
 "NZF": {
 "industry": "Asset Management",
@@ -21154,12 +21154,12 @@
 "ts": 1794450378.8970025
 },
 "OC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Building Products & Equipment",
+"market_cap": 10086017024,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Owens Corning Inc",
+"ts": 1798248658.407295
 },
 "OCC": {
 "industry": "Communication Equipment",
@@ -21179,11 +21179,11 @@
 },
 "OCS": {
 "industry": "Biotechnology",
-"market_cap": 432352320,
+"market_cap": 516409536,
 "misses": 0,
 "sector": "Healthcare",
 "short_name": "Oculis Holding AG",
-"ts": 1794282290.8050506
+"ts": 1798248631.146041
 },
 "OCSL": {
 "industry": "Asset Management",
@@ -21394,12 +21394,12 @@
 "ts": 1793756186.1057236
 },
 "OLLI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Discount Stores",
+"market_cap": 5789855232,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "Ollie's Bargain Outlet Holdings",
+"ts": 1798248658.7177038
 },
 "OLMA": {
 "industry": "Biotechnology",
@@ -21586,12 +21586,12 @@
 "ts": 1785451959.2047493
 },
 "OPFI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Credit Services",
+"market_cap": 791390144,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "OppFi Inc.",
+"ts": 1798248631.2303467
 },
 "OPHC": {
 "industry": "",
@@ -21882,20 +21882,20 @@
 "ts": 1794620312.155258
 },
 "OVV": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Oil & Gas E&P",
+"market_cap": 15625374720,
+"misses": 0,
+"sector": "Energy",
+"short_name": "Ovintiv Inc. (DE)",
+"ts": 1798248656.0964053
 },
 "OWL": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Asset Management",
+"market_cap": 15129860096,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Blue Owl Capital Inc.",
+"ts": 1798248657.4351187
 },
 "OWLT": {
 "industry": "Medical Devices",
@@ -21930,12 +21930,12 @@
 "ts": 1797907817.8503785
 },
 "OZK": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Regional",
+"market_cap": 4764870144,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Bank OZK",
+"ts": 1798248631.2421417
 },
 "P": {
 "industry": "",
@@ -21954,12 +21954,12 @@
 "ts": 1789688499.992924
 },
 "PAAS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Gold",
+"market_cap": 13985968128,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Pan American Silver Corp.",
+"ts": 1798248658.8087387
 },
 "PAC": {
 "industry": "",
@@ -21978,12 +21978,12 @@
 "ts": 1795498091.4124432
 },
 "PACK": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Packaging & Containers",
+"market_cap": 265080112,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Ranpak Holdings Corp",
+"ts": 1798248631.2481968
 },
 "PACS": {
 "industry": "Medical Care Facilities",
@@ -22035,11 +22035,11 @@
 },
 "PAL": {
 "industry": "Integrated Freight & Logistics",
-"market_cap": 94818888,
+"market_cap": 86436752,
 "misses": 0,
 "sector": "Industrials",
 "short_name": "Proficient Auto Logistics, Inc.",
-"ts": 1794282290.9875607
+"ts": 1798248631.3028898
 },
 "PAM": {
 "industry": "Conglomerates",
@@ -22322,12 +22322,12 @@
 "ts": 1798076620.3526495
 },
 "PCVX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Biotechnology",
+"market_cap": 7189984768,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Vaxcyte, Inc.",
+"ts": 1798248659.0465841
 },
 "PCYO": {
 "industry": "Utilities - Regulated Water",
@@ -22419,11 +22419,11 @@
 },
 "PDYN": {
 "industry": "Software - Infrastructure",
-"market_cap": 174658336,
+"market_cap": 157234496,
 "misses": 0,
 "sector": "Technology",
 "short_name": "Palladyne AI Corp.",
-"ts": 1794282291.0011227
+"ts": 1798248631.321557
 },
 "PEB": {
 "industry": "REIT - Hotel & Motel",
@@ -22554,12 +22554,12 @@
 "ts": 1797472540.2477038
 },
 "PFG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Asset Management",
+"market_cap": 21127211008,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Principal Financial Group Inc",
+"ts": 1798248657.742473
 },
 "PFGC": {
 "industry": "",
@@ -22842,12 +22842,12 @@
 "ts": 1794013477.0309417
 },
 "PKG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Packaging & Containers",
+"market_cap": 20749256704,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Packaging Corporation of Americ",
+"ts": 1798248657.6593668
 },
 "PKOH": {
 "industry": "Specialty Industrial Machinery",
@@ -23137,12 +23137,12 @@
 "ts": 1794282318.4338152
 },
 "PNW": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Utilities - Regulated Electric",
+"market_cap": 12092243968,
+"misses": 0,
+"sector": "Utilities",
+"short_name": "Pinnacle West Capital Corporati",
+"ts": 1798248657.1250293
 },
 "POAS": {
 "industry": "Medical Devices",
@@ -23153,12 +23153,12 @@
 "ts": 1794620310.1652124
 },
 "PODD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Medical Devices",
+"market_cap": 9982492672,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Insulet Corporation",
+"ts": 1798248657.338763
 },
 "POET": {
 "industry": "",
@@ -23241,12 +23241,12 @@
 "ts": 1797641429.3301888
 },
 "PPG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Chemicals",
+"market_cap": 25840883712,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "PPG Industries, Inc.",
+"ts": 1798248656.9979277
 },
 "PPHC": {
 "industry": "Consulting Services",
@@ -23289,20 +23289,20 @@
 "ts": 1793675108.7092502
 },
 "PR": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Oil & Gas E&P",
+"market_cap": 17353238528,
+"misses": 0,
+"sector": "Energy",
+"short_name": "Permian Resources Corporation",
+"ts": 1798248656.1414087
 },
 "PRAA": {
 "industry": "Credit Services",
-"market_cap": 478645888,
+"market_cap": 421254048,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "PRA Group, Inc.",
-"ts": 1794282327.3730962
+"ts": 1798248631.319652
 },
 "PRAX": {
 "industry": "",
@@ -23369,12 +23369,12 @@
 "ts": 1793843002.6882246
 },
 "PRI": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Insurance - Life",
+"market_cap": 7944439808,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Primerica, Inc.",
+"ts": 1798248631.3826811
 },
 "PRIM": {
 "industry": "",
@@ -23481,12 +23481,12 @@
 "ts": 1794013477.0634742
 },
 "PRU": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Insurance - Life",
+"market_cap": 38175899648,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Prudential Financial, Inc.",
+"ts": 1798248656.4514027
 },
 "PRVA": {
 "industry": "",
@@ -23881,12 +23881,12 @@
 "ts": 1797472458.8922398
 },
 "QLYS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Software - Infrastructure",
+"market_cap": 8303902720,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Qualys, Inc.",
+"ts": 1798248657.7522569
 },
 "QMCO": {
 "industry": "",
@@ -23945,12 +23945,12 @@
 "ts": 1793756188.3102653
 },
 "QSR": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Restaurants",
+"market_cap": 36785643520,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Restaurant Brands International",
+"ts": 1798248655.942379
 },
 "QTRX": {
 "industry": "",
@@ -23977,12 +23977,12 @@
 "ts": 1793756191.4506056
 },
 "QUAD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Specialty Business Services",
+"market_cap": 345229952,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Quad Graphics, Inc",
+"ts": 1798248631.4029698
 },
 "QUBT": {
 "industry": "",
@@ -24025,12 +24025,12 @@
 "ts": 1796381253.4830499
 },
 "QXO": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Industrial Distribution",
+"market_cap": 11241953280,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "QXO, Inc.",
+"ts": 1798248658.0616264
 },
 "R": {
 "industry": "",
@@ -24057,12 +24057,12 @@
 "ts": 1792108248.114005
 },
 "RACE": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Auto Manufacturers",
+"market_cap": 72881577984,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Ferrari N.V.",
+"ts": 1798248659.5182655
 },
 "RAIL": {
 "industry": "",
@@ -24121,12 +24121,12 @@
 "ts": 1794450378.2409272
 },
 "RBC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Tools & Accessories",
+"market_cap": 17156311040,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "RBC Bearings Incorporated",
+"ts": 1798248659.7628207
 },
 "RBCAA": {
 "industry": "Banks - Regional",
@@ -24249,12 +24249,12 @@
 "ts": 1787176582.9656339
 },
 "RCUS": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Biotechnology",
+"market_cap": 2237614080,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Arcus Biosciences, Inc.",
+"ts": 1798248631.4123998
 },
 "RDAC": {
 "industry": "Shell Companies",
@@ -24321,20 +24321,20 @@
 "ts": 1793675108.946529
 },
 "RDW": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Aerospace & Defense",
+"market_cap": 1581386112,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Redwire Corporation",
+"ts": 1798248631.455541
 },
 "RDWR": {
 "industry": "Software - Infrastructure",
-"market_cap": 1349164672,
+"market_cap": 2032163328,
 "misses": 0,
 "sector": "Technology",
 "short_name": "Radware Ltd.",
-"ts": 1794282320.0851963
+"ts": 1798248631.4716334
 },
 "RDY": {
 "industry": "Drug Manufacturers - Specialty & Generic",
@@ -24369,12 +24369,12 @@
 "ts": 1794450380.3334212
 },
 "REG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Retail",
+"market_cap": 13754887168,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Regency Centers Corporation",
+"ts": 1798248657.188454
 },
 "REGN": {
 "industry": "",
@@ -24529,12 +24529,12 @@
 "ts": 1798162544.6429849
 },
 "RGLD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Gold",
+"market_cap": 21986619392,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Royal Gold, Inc.",
+"ts": 1798248659.6034079
 },
 "RGNX": {
 "industry": "Biotechnology",
@@ -24586,11 +24586,11 @@
 },
 "RHLD": {
 "industry": "Specialty Business Services",
-"market_cap": 1281240704,
+"market_cap": 1405494016,
 "misses": 0,
 "sector": "Industrials",
 "short_name": "Resolute Holdings Management",
-"ts": 1794282318.3752394
+"ts": 1798248631.4733248
 },
 "RHP": {
 "industry": "",
@@ -24681,12 +24681,12 @@
 "ts": 1794620310.8628473
 },
 "RJF": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Asset Management",
+"market_cap": 29601933312,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Raymond James Financial, Inc.",
+"ts": 1798248657.308105
 },
 "RKLB": {
 "industry": "",
@@ -24905,12 +24905,12 @@
 "ts": 1793675109.1348941
 },
 "ROCK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Building Products & Equipment",
+"market_cap": 742363264,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Gibraltar Industries, Inc.",
+"ts": 1798248631.5472813
 },
 "ROG": {
 "industry": "Electronic Components",
@@ -24993,20 +24993,20 @@
 "ts": 1794282291.540023
 },
 "RPD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Software - Infrastructure",
+"market_cap": 1496135808,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Rapid7, Inc.",
+"ts": 1798248631.5680106
 },
 "RPGL": {
 "industry": "Software - Application",
-"market_cap": 13453209,
+"market_cap": 165692224,
 "misses": 0,
 "sector": "Technology",
 "short_name": "Republic Power Group Limited",
-"ts": 1792108224.205118
+"ts": 1798248631.5675035
 },
 "RPM": {
 "industry": "",
@@ -25065,28 +25065,28 @@
 "ts": 1793843008.7278492
 },
 "RRR": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Resorts & Casinos",
+"market_cap": 4996574208,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Red Rock Resorts, Inc.",
+"ts": 1798248631.6061857
 },
 "RRX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Specialty Industrial Machinery",
+"market_cap": 11464712192,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Regal Rexnord Corporation",
+"ts": 1798248658.757371
 },
 "RS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Steel",
+"market_cap": 20939163648,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Reliance, Inc.",
+"ts": 1798248659.8306985
 },
 "RSG": {
 "industry": "",
@@ -25105,12 +25105,12 @@
 "ts": 1798162469.1426413
 },
 "RSKD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Software - Application",
+"market_cap": 1434935680,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Riskified Ltd.",
+"ts": 1798248631.6211045
 },
 "RSSS": {
 "industry": "Software - Application",
@@ -25282,11 +25282,11 @@
 },
 "RYAM": {
 "industry": "Chemicals",
-"market_cap": 384895552,
+"market_cap": 339573920,
 "misses": 0,
 "sector": "Basic Materials",
 "short_name": "Rayonier Advanced Materials Inc",
-"ts": 1794282291.5877125
+"ts": 1798248631.6739755
 },
 "RYAN": {
 "industry": "Insurance Brokers",
@@ -25353,12 +25353,12 @@
 "ts": 1794620310.7963967
 },
 "SAFE": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "REIT - Diversified",
+"market_cap": 603283264,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Safehold Inc. New",
+"ts": 1798248631.8040218
 },
 "SAFT": {
 "industry": "Insurance - Property & Casualty",
@@ -25370,11 +25370,11 @@
 },
 "SAH": {
 "industry": "Auto & Truck Dealerships",
-"market_cap": 1951029632,
+"market_cap": 1834366208,
 "misses": 0,
 "sector": "Consumer Cyclical",
 "short_name": "Sonic Automotive, Inc.",
-"ts": 1794013503.8302119
+"ts": 1798248631.7264369
 },
 "SAIA": {
 "industry": "",
@@ -25393,12 +25393,12 @@
 "ts": 1798162544.6429849
 },
 "SAIL": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Software - Infrastructure",
+"market_cap": 16120513536,
+"misses": 0,
+"sector": "Technology",
+"short_name": "SailPoint, Inc.",
+"ts": 1798248656.412795
 },
 "SAIQ": {
 "industry": "Aerospace & Defense",
@@ -25497,12 +25497,12 @@
 "ts": 1793843006.3462663
 },
 "SBAC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Specialty",
+"market_cap": 20109699072,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "SBA Communications Corporation",
+"ts": 1798248658.3733082
 },
 "SBC": {
 "industry": "Consulting Services",
@@ -25513,12 +25513,12 @@
 "ts": 1794620286.9358034
 },
 "SBCF": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Regional",
+"market_cap": 2688955648,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Seacoast Banking Corporation of",
+"ts": 1798248631.7211
 },
 "SBET": {
 "industry": "Capital Markets",
@@ -25538,11 +25538,11 @@
 },
 "SBGI": {
 "industry": "Broadcasting",
-"market_cap": 1030042944,
+"market_cap": 1299316352,
 "misses": 0,
 "sector": "Communication Services",
 "short_name": "Sinclair, Inc.",
-"ts": 1794282327.3111677
+"ts": 1798248631.763406
 },
 "SBH": {
 "industry": "Specialty Retail",
@@ -25681,12 +25681,12 @@
 "ts": 1791251812.0440435
 },
 "SCSC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Electronics & Computer Distribution",
+"market_cap": 936984768,
+"misses": 0,
+"sector": "Technology",
+"short_name": "ScanSource, Inc.",
+"ts": 1798248631.804717
 },
 "SCYX": {
 "industry": "Drug Manufacturers - Specialty & Generic",
@@ -25753,12 +25753,12 @@
 "ts": 1794013500.5386968
 },
 "SEB": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798076620.3526495
+"industry": "Conglomerates",
+"market_cap": 3468070144,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Seaboard Corporation",
+"ts": 1798248631.826807
 },
 "SEDG": {
 "industry": "Solar",
@@ -25777,12 +25777,12 @@
 "ts": 1794620286.9651496
 },
 "SEI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Oil & Gas Equipment & Services",
+"market_cap": 7095123968,
+"misses": 0,
+"sector": "Energy",
+"short_name": "Solaris Energy Infrastructure, ",
+"ts": 1798248660.018898
 },
 "SEIC": {
 "industry": "",
@@ -25809,12 +25809,12 @@
 "ts": 1797555436.7388043
 },
 "SEPN": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Biotechnology",
+"market_cap": 2615207424,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Septerna, Inc.",
+"ts": 1798248631.8760195
 },
 "SERV": {
 "industry": "Integrated Freight & Logistics",
@@ -25897,12 +25897,12 @@
 "ts": 1798162544.6429849
 },
 "SFNC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Regional",
+"market_cap": 2588593664,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Simmons First National Corporat",
+"ts": 1798248631.9240901
 },
 "SFST": {
 "industry": "Banks - Regional",
@@ -25913,12 +25913,12 @@
 "ts": 1794450375.036567
 },
 "SG": {
-"industry": "",
-"market_cap": 0,
-"misses": 4,
-"sector": "",
-"short_name": "",
-"ts": 1793929457.3866737
+"industry": "Restaurants",
+"market_cap": 1463917568,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Sweetgreen, Inc.",
+"ts": 1798248631.9189625
 },
 "SGHC": {
 "industry": "",
@@ -25937,20 +25937,20 @@
 "ts": 1794620286.9811206
 },
 "SGI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Furnishings, Fixtures & Appliances",
+"market_cap": 13550208000,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Somnigroup International Inc.",
+"ts": 1798248657.9573586
 },
 "SGLY": {
 "industry": "Integrated Freight & Logistics",
-"market_cap": 4879152,
+"market_cap": 2374344,
 "misses": 0,
 "sector": "Industrials",
-"short_name": "Singularity Future Technology L",
-"ts": 1785796710.4427557
+"short_name": "Compower Ltd.",
+"ts": 1798248631.9545586
 },
 "SGML": {
 "industry": "",
@@ -25961,12 +25961,12 @@
 "ts": 1798162469.1426413
 },
 "SGMT": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798076620.3526495
+"industry": "Biotechnology",
+"market_cap": 714392512,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Sagimet Biosciences Inc. - Seri",
+"ts": 1798248631.9616177
 },
 "SGP": {
 "industry": "Biotechnology",
@@ -26065,12 +26065,12 @@
 "ts": 1798162469.1426413
 },
 "SHOO": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Footwear & Accessories",
+"market_cap": 2210994688,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Steven Madden, Ltd.",
+"ts": 1798248632.0349047
 },
 "SHOP": {
 "industry": "",
@@ -26193,11 +26193,11 @@
 },
 "SITE": {
 "industry": "Industrial Distribution",
-"market_cap": 4942919680,
+"market_cap": 4805760000,
 "misses": 0,
 "sector": "Industrials",
 "short_name": "SiteOne Landscape Supply, Inc.",
-"ts": 1793675144.2197344
+"ts": 1798248632.0407643
 },
 "SITM": {
 "industry": "",
@@ -26208,12 +26208,12 @@
 "ts": 1798076699.0356958
 },
 "SJM": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Packaged Foods",
+"market_cap": 13896187904,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "The J.M. Smucker Company",
+"ts": 1798248657.5878348
 },
 "SJT": {
 "industry": "Oil & Gas E&P",
@@ -26376,12 +26376,12 @@
 "ts": 1790903166.909028
 },
 "SLF": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Insurance - Diversified",
+"market_cap": 38217916416,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Sun Life Financial Inc.",
+"ts": 1798248632.0920072
 },
 "SLG": {
 "industry": "REIT - Office",
@@ -26489,11 +26489,11 @@
 },
 "SMBK": {
 "industry": "Banks - Regional",
-"market_cap": 829275904,
+"market_cap": 681970944,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "SmartFinancial, Inc.",
-"ts": 1794282333.9281738
+"ts": 1798248632.078971
 },
 "SMC": {
 "industry": "Oil & Gas Midstream",
@@ -26536,12 +26536,12 @@
 "ts": 1797074604.2483363
 },
 "SMMT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Biotechnology",
+"market_cap": 18082662400,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Summit Therapeutics Inc.",
+"ts": 1798248655.9457293
 },
 "SMP": {
 "industry": "Auto Parts",
@@ -26560,12 +26560,12 @@
 "ts": 1793843000.2737503
 },
 "SMR": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1797641429.3301888
+"industry": "Specialty Industrial Machinery",
+"market_cap": 1244021760,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "NuScale Power Corporation",
+"ts": 1798248632.1083283
 },
 "SMTC": {
 "industry": "",
@@ -26608,12 +26608,12 @@
 "ts": 1796332103.645552
 },
 "SMXT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Solar",
+"market_cap": 34902348,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Solarmax Technology Inc.",
+"ts": 1798248632.1649003
 },
 "SN": {
 "industry": "",
@@ -27126,12 +27126,12 @@
 "ts": 1788305798.96417
 },
 "SSNC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Software - Application",
+"market_cap": 19301869568,
+"misses": 0,
+"sector": "Technology",
+"short_name": "SS&C Technologies Holdings, Inc",
+"ts": 1798248655.9949582
 },
 "SSP": {
 "industry": "Broadcasting",
@@ -27174,12 +27174,12 @@
 "ts": 1798076620.3526495
 },
 "SSYS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Computer Hardware",
+"market_cap": 458073184,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Stratasys, Ltd.",
+"ts": 1798248632.1912043
 },
 "ST": {
 "industry": "Scientific & Technical Instruments",
@@ -27222,20 +27222,20 @@
 "ts": 1794282324.6532562
 },
 "STC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Insurance - Property & Casualty",
+"market_cap": 1418575104,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Stewart Information Services Co",
+"ts": 1798248632.1974626
 },
 "STE": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Medical Devices",
+"market_cap": 24509812736,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "STERIS plc (Ireland)",
+"ts": 1798248658.2058225
 },
 "STEP": {
 "industry": "Asset Management",
@@ -27311,11 +27311,11 @@
 },
 "STLN": {
 "industry": "Medical Care Facilities",
-"market_cap": 407964096,
+"market_cap": 371247328,
 "misses": 0,
 "sector": "Healthcare",
 "short_name": "Starling Oncology, Inc.",
-"ts": 1794282321.40946
+"ts": 1798248632.229178
 },
 "STM": {
 "industry": "",
@@ -27326,12 +27326,12 @@
 "ts": 1798076699.0356958
 },
 "STN": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Engineering & Construction",
+"market_cap": 10074878976,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Stantec Inc",
+"ts": 1798248632.2485092
 },
 "STNE": {
 "industry": "Software - Infrastructure",
@@ -27439,11 +27439,11 @@
 },
 "STWD": {
 "industry": "REIT - Mortgage",
-"market_cap": 4758504960,
+"market_cap": 4221736448,
 "misses": 0,
 "sector": "Real Estate",
 "short_name": "STARWOOD PROPERTY TRUST, INC. S",
-"ts": 1793756185.6881561
+"ts": 1798248632.2597938
 },
 "STX": {
 "industry": "",
@@ -27470,12 +27470,12 @@
 "ts": 1798076699.0356958
 },
 "SUI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Residential",
+"market_cap": 15508500480,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Sun Communities, Inc.",
+"ts": 1798248656.684788
 },
 "SUNB": {
 "industry": "",
@@ -27502,12 +27502,12 @@
 "ts": 1793756184.2392077
 },
 "SUPX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Software - Infrastructure",
+"market_cap": 169462320,
+"misses": 0,
+"sector": "Technology",
+"short_name": "SuperX AI Technology Limited",
+"ts": 1798248632.325354
 },
 "SVAQ": {
 "industry": "Shell Companies",
@@ -27582,12 +27582,12 @@
 "ts": 1794282316.9841318
 },
 "SW": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Packaging & Containers",
+"market_cap": 20545720320,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Smurfit WestRock plc",
+"ts": 1798248658.1116312
 },
 "SWBI": {
 "industry": "Aerospace & Defense",
@@ -27606,12 +27606,12 @@
 "ts": 1794282291.8828392
 },
 "SWK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Tools & Accessories",
+"market_cap": 15192293376,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Stanley Black & Decker, Inc.",
+"ts": 1798248657.2783203
 },
 "SWKS": {
 "industry": "",
@@ -27679,19 +27679,19 @@
 },
 "SYBT": {
 "industry": "Banks - Regional",
-"market_cap": 2518803712,
+"market_cap": 2040081792,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Stock Yards Bancorp, Inc.",
-"ts": 1794282323.8428273
+"ts": 1798248632.342808
 },
 "SYF": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Credit Services",
+"market_cap": 19964166144,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Synchrony Financial",
+"ts": 1798248656.2518075
 },
 "SYK": {
 "industry": "",
@@ -27710,12 +27710,12 @@
 "ts": 1798162544.6429849
 },
 "SYNA": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Semiconductors",
+"market_cap": 4659360256,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Synaptics Incorporated",
+"ts": 1798248659.914525
 },
 "SYRE": {
 "industry": "",
@@ -27750,12 +27750,12 @@
 "ts": 1797472540.2477038
 },
 "TAC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Utilities - Independent Power Producers",
+"market_cap": 4931117056,
+"misses": 0,
+"sector": "Utilities",
+"short_name": "TransAlta Corporation",
+"ts": 1798248632.3997571
 },
 "TACH": {
 "industry": "Shell Companies",
@@ -27829,12 +27829,12 @@
 "ts": 1793756187.7147408
 },
 "TASK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Information Technology Services",
+"market_cap": 908143488,
+"misses": 0,
+"sector": "Technology",
+"short_name": "TaskUs, Inc.",
+"ts": 1798248632.3818817
 },
 "TATT": {
 "industry": "Aerospace & Defense",
@@ -27902,11 +27902,11 @@
 },
 "TBN": {
 "industry": "Oil & Gas E&P",
-"market_cap": 1001254592,
+"market_cap": 728566592,
 "misses": 0,
 "sector": "Energy",
 "short_name": "Tamboran Resources Corporation",
-"ts": 1794282330.7467659
+"ts": 1798248632.3973222
 },
 "TBPH": {
 "industry": "Biotechnology",
@@ -27981,12 +27981,12 @@
 "ts": 1794450380.9794111
 },
 "TD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Banks - Diversified",
+"market_cap": 178308988928,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Toronto Dominion Bank (The)",
+"ts": 1798248659.0534673
 },
 "TDAY": {
 "industry": "Publishing",
@@ -28053,12 +28053,12 @@
 "ts": 1793756191.894692
 },
 "TDY": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Scientific & Technical Instruments",
+"market_cap": 30717798400,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Teledyne Technologies Incorpora",
+"ts": 1798248657.635798
 },
 "TE": {
 "industry": "Electrical Equipment & Parts",
@@ -28085,12 +28085,12 @@
 "ts": 1793675136.137546
 },
 "TECK": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Copper",
+"market_cap": 23837714432,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Teck Resources Ltd",
+"ts": 1798248658.8079865
 },
 "TECX": {
 "industry": "Biotechnology",
@@ -28198,11 +28198,11 @@
 },
 "TFIN": {
 "industry": "Banks - Regional",
-"market_cap": 1508729600,
+"market_cap": 1198946048,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Triumph Financial, Inc.",
-"ts": 1794282319.0488951
+"ts": 1798248632.4139724
 },
 "TFPM": {
 "industry": "Other Precious Metals & Mining",
@@ -28214,11 +28214,11 @@
 },
 "TFSL": {
 "industry": "Banks - Regional",
-"market_cap": 4627354624,
+"market_cap": 3956210432,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "TFS Financial Corporation",
-"ts": 1794282322.7705884
+"ts": 1798248632.4771485
 },
 "TFX": {
 "industry": "",
@@ -28254,11 +28254,11 @@
 },
 "TGLS": {
 "industry": "Building Materials",
-"market_cap": 2089129728,
+"market_cap": 2490180352,
 "misses": 0,
 "sector": "Basic Materials",
 "short_name": "Tecnoglass Holdings Inc.",
-"ts": 1794282321.2174795
+"ts": 1798248632.4965618
 },
 "TGS": {
 "industry": "Oil & Gas Integrated",
@@ -28277,12 +28277,12 @@
 "ts": 1797413736.297494
 },
 "TGTX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Biotechnology",
+"market_cap": 9962153984,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "TG Therapeutics, Inc.",
+"ts": 1798248657.4598205
 },
 "TH": {
 "industry": "Specialty Business Services",
@@ -28293,12 +28293,12 @@
 "ts": 1794013501.027222
 },
 "THC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Medical Care Facilities",
+"market_cap": 24727992320,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Tenet Healthcare Corporation",
+"ts": 1798248656.7682593
 },
 "THFF": {
 "industry": "Banks - Regional",
@@ -28365,12 +28365,12 @@
 "ts": 1794282316.9797406
 },
 "TIGO": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Telecom Services",
+"market_cap": 14854074368,
+"misses": 0,
+"sector": "Communication Services",
+"short_name": "Millicom International Cellular",
+"ts": 1798248656.997224
 },
 "TII": {
 "industry": "Other Industrial Metals & Mining",
@@ -28502,11 +28502,11 @@
 },
 "TLS": {
 "industry": "Software - Infrastructure",
-"market_cap": 535862816,
+"market_cap": 844526144,
 "misses": 0,
 "sector": "Technology",
 "short_name": "Telos Corporation",
-"ts": 1794282292.0748966
+"ts": 1798248632.587035
 },
 "TLSI": {
 "industry": "Medical Devices",
@@ -28676,20 +28676,20 @@
 "ts": 1785450781.2764583
 },
 "TOL": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Residential Construction",
+"market_cap": 11879332864,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Toll Brothers, Inc.",
+"ts": 1798248656.798968
 },
 "TONT": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Shell Companies",
+"market_cap": 152924032,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Graf Global Corp.",
+"ts": 1798248632.555379
 },
 "TONX": {
 "industry": "Software - Application",
@@ -28716,12 +28716,12 @@
 "ts": 1798162544.6429849
 },
 "TOWN": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Regional",
+"market_cap": 2872319488,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Towne Bank",
+"ts": 1798248632.5601182
 },
 "TOYO": {
 "industry": "Solar",
@@ -28756,12 +28756,12 @@
 "ts": 1798162544.6429849
 },
 "TPL": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Oil & Gas E&P",
+"market_cap": 19255662592,
+"misses": 0,
+"sector": "Energy",
+"short_name": "Texas Pacific Land Corporation",
+"ts": 1798248658.3473167
 },
 "TPR": {
 "industry": "",
@@ -28876,12 +28876,12 @@
 "ts": 1793843004.301203
 },
 "TRMB": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Scientific & Technical Instruments",
+"market_cap": 13362575360,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Trimble Inc.",
+"ts": 1798248658.8909779
 },
 "TRMD": {
 "industry": "",
@@ -28932,12 +28932,12 @@
 "ts": 1797555436.7388043
 },
 "TROW": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Asset Management",
+"market_cap": 20291563520,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "T. Rowe Price Group, Inc.",
+"ts": 1798248657.6420586
 },
 "TROX": {
 "industry": "Chemicals",
@@ -28948,12 +28948,12 @@
 "ts": 1793408629.0135345
 },
 "TRP": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Oil & Gas Midstream",
+"market_cap": 71777738752,
+"misses": 0,
+"sector": "Energy",
+"short_name": "TC Energy Corporation",
+"ts": 1798248660.2183728
 },
 "TRS": {
 "industry": "Packaging & Containers",
@@ -28997,11 +28997,11 @@
 },
 "TRUP": {
 "industry": "Insurance - Property & Casualty",
-"market_cap": 1535888640,
+"market_cap": 1712465664,
 "misses": 0,
 "sector": "Financial Services",
 "short_name": "Trupanion, Inc.",
-"ts": 1794282321.3668973
+"ts": 1798248632.564708
 },
 "TRV": {
 "industry": "",
@@ -29100,12 +29100,12 @@
 "ts": 1798076620.3526495
 },
 "TSSI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Information Technology Services",
+"market_cap": 156622224,
+"misses": 0,
+"sector": "Technology",
+"short_name": "TSS, Inc.",
+"ts": 1798248632.6661587
 },
 "TT": {
 "industry": "",
@@ -29364,20 +29364,20 @@
 "ts": 1795498091.281903
 },
 "TXRH": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Restaurants",
+"market_cap": 11680661504,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Texas Roadhouse, Inc.",
+"ts": 1798248658.65731
 },
 "TXT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Aerospace & Defense",
+"market_cap": 13960253440,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Textron Inc.",
+"ts": 1798248656.970168
 },
 "TY": {
 "industry": "Asset Management",
@@ -29484,12 +29484,12 @@
 "ts": 1793756193.7764993
 },
 "UCAR": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Auto & Truck Dealerships",
+"market_cap": 7188701,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "U Power Limited",
+"ts": 1798248632.649319
 },
 "UCB": {
 "industry": "Banks - Regional",
@@ -29604,12 +29604,12 @@
 "ts": 1794450375.6271904
 },
 "UI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Communication Equipment",
+"market_cap": 50932797440,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Ubiquiti Inc.",
+"ts": 1798248632.705379
 },
 "UIS": {
 "industry": "Information Technology Services",
@@ -29661,11 +29661,11 @@
 },
 "UMAC": {
 "industry": "Computer Hardware",
-"market_cap": 730364096,
+"market_cap": 633841920,
 "misses": 0,
 "sector": "Technology",
 "short_name": "Unusual Machines, Inc.",
-"ts": 1793756192.2207906
+"ts": 1798248632.713904
 },
 "UMBF": {
 "industry": "",
@@ -29700,12 +29700,12 @@
 "ts": 1794282292.2428741
 },
 "UNF": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Specialty Business Services",
+"market_cap": 3483131648,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "Unifirst Corporation",
+"ts": 1798248632.7199402
 },
 "UNFI": {
 "industry": "Food Distribution",
@@ -29724,12 +29724,12 @@
 "ts": 1797472540.2477038
 },
 "UNIT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "REIT - Specialty",
+"market_cap": 1017444352,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Uniti Group Inc.",
+"ts": 1798248632.7439003
 },
 "UNM": {
 "industry": "",
@@ -29764,12 +29764,12 @@
 "ts": 1793929457.3866737
 },
 "UPBD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Software - Application",
+"market_cap": 1797170944,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Upbound Group, Inc.",
+"ts": 1798248632.8428848
 },
 "UPC": {
 "industry": "Drug Manufacturers - Specialty & Generic",
@@ -29884,12 +29884,12 @@
 "ts": 1794450379.3789883
 },
 "USFD": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Food Distribution",
+"market_cap": 23635415040,
+"misses": 0,
+"sector": "Consumer Defensive",
+"short_name": "US Foods Holding Corp.",
+"ts": 1798248656.8761857
 },
 "USLM": {
 "industry": "Building Materials",
@@ -30076,12 +30076,12 @@
 "ts": 1797641429.3301888
 },
 "VCEL": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Biotechnology",
+"market_cap": 3224570880,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Vericel Corporation",
+"ts": 1798248632.8325474
 },
 "VCIG": {
 "industry": "Consulting Services",
@@ -30108,12 +30108,12 @@
 "ts": 1793675109.879854
 },
 "VCYT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Diagnostics & Research",
+"market_cap": 2804974848,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Veracyte, Inc.",
+"ts": 1798248632.8839252
 },
 "VECO": {
 "industry": "Semiconductor Equipment & Materials",
@@ -30188,12 +30188,12 @@
 "ts": 1794013502.8062322
 },
 "VFC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Apparel Manufacturing",
+"market_cap": 7018584576,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "V.F. Corporation",
+"ts": 1798248659.1436741
 },
 "VFF": {
 "industry": "Farm Products",
@@ -30212,12 +30212,12 @@
 "ts": 1794450379.7583406
 },
 "VG": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Oil & Gas Midstream",
+"market_cap": 29104025600,
+"misses": 0,
+"sector": "Energy",
+"short_name": "Venture Global, Inc.",
+"ts": 1798248659.450266
 },
 "VGAS": {
 "industry": "",
@@ -30252,12 +30252,12 @@
 "ts": 1795751171.956393
 },
 "VIA": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Software - Application",
+"market_cap": 3466134272,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Via Transportation, Inc.",
+"ts": 1798248632.8643546
 },
 "VIAV": {
 "industry": "",
@@ -30268,12 +30268,12 @@
 "ts": 1798162544.6429849
 },
 "VICI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Diversified",
+"market_cap": 26525151232,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "VICI Properties Inc.",
+"ts": 1798248656.1043835
 },
 "VICR": {
 "industry": "",
@@ -30372,12 +30372,12 @@
 "ts": 1794450379.1239102
 },
 "VKTX": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Biotechnology",
+"market_cap": 3668813568,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Viking Therapeutics, Inc.",
+"ts": 1798248656.7188387
 },
 "VLGEA": {
 "industry": "Grocery Stores",
@@ -30500,12 +30500,12 @@
 "ts": 1798162544.6429849
 },
 "VNT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Scientific & Technical Instruments",
+"market_cap": 5868431872,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Vontier Corporation",
+"ts": 1798248632.9319947
 },
 "VOR": {
 "industry": "Biotechnology",
@@ -30588,12 +30588,12 @@
 "ts": 1790815648.5723755
 },
 "VRNS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Software - Infrastructure",
+"market_cap": 5733797888,
+"misses": 0,
+"sector": "Technology",
+"short_name": "Varonis Systems, Inc.",
+"ts": 1798248655.944847
 },
 "VRRM": {
 "industry": "Information Technology Services",
@@ -30652,12 +30652,12 @@
 "ts": 1797472540.2477038
 },
 "VSAT": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Communication Equipment",
+"market_cap": 8484997120,
+"misses": 0,
+"sector": "Technology",
+"short_name": "ViaSat, Inc.",
+"ts": 1798248656.7673125
 },
 "VSEC": {
 "industry": "",
@@ -30708,12 +30708,12 @@
 "ts": 1794013477.5478673
 },
 "VSXY": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Apparel Retail",
+"market_cap": 6163402752,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Victorias Secret & Co.",
+"ts": 1798248656.5609832
 },
 "VTEX": {
 "industry": "Software - Application",
@@ -30740,12 +30740,12 @@
 "ts": 1798076699.0356958
 },
 "VTRS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Drug Manufacturers - Specialty & Generic",
+"market_cap": 22447585280,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Viatris Inc.",
+"ts": 1798248657.7994998
 },
 "VTS": {
 "industry": "Oil & Gas E&P",
@@ -31052,12 +31052,12 @@
 "ts": 1797472540.2477038
 },
 "WEN": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Restaurants",
+"market_cap": 1856968576,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Wendy's Company (The)",
+"ts": 1798248632.8972638
 },
 "WENN": {
 "industry": "",
@@ -31411,20 +31411,20 @@
 "ts": 1798162544.6429849
 },
 "WPM": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Gold",
+"market_cap": 62183010304,
+"misses": 0,
+"sector": "Basic Materials",
+"short_name": "Wheaton Precious Metals Corp",
+"ts": 1798248657.4344523
 },
 "WRB": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Insurance - Property & Casualty",
+"market_cap": 27811672064,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "W.R. Berkley Corporation",
+"ts": 1798248659.5950563
 },
 "WRBY": {
 "industry": "Medical Instruments & Supplies",
@@ -31451,12 +31451,12 @@
 "ts": 1794282318.5833848
 },
 "WSBC": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Banks - Regional",
+"market_cap": 3027371008,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "WesBanco, Inc.",
+"ts": 1798248632.9800515
 },
 "WSBF": {
 "industry": "Banks - Regional",
@@ -31587,12 +31587,12 @@
 "ts": 1794013502.1061077
 },
 "WTW": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Insurance Brokers",
+"market_cap": 32800391168,
+"misses": 0,
+"sector": "Financial Services",
+"short_name": "Willis Towers Watson Public Lim",
+"ts": 1798248656.476032
 },
 "WU": {
 "industry": "Credit Services",
@@ -31635,12 +31635,12 @@
 "ts": 1798162544.6429849
 },
 "WWW": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Footwear & Accessories",
+"market_cap": 1910160640,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "Wolverine World Wide, Inc.",
+"ts": 1798248633.050084
 },
 "WXM": {
 "industry": "Industrial Distribution",
@@ -31651,12 +31651,12 @@
 "ts": 1786486698.6235182
 },
 "WY": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "REIT - Specialty",
+"market_cap": 13945860096,
+"misses": 0,
+"sector": "Real Estate",
+"short_name": "Weyerhaeuser Company",
+"ts": 1798248656.1489224
 },
 "WYFI": {
 "industry": "",
@@ -31707,12 +31707,12 @@
 "ts": 1798162544.6429849
 },
 "XERS": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Drug Manufacturers - Specialty & Generic",
+"market_cap": 3798333952,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Xeris Biopharma Holdings, Inc.",
+"ts": 1798248633.0663667
 },
 "XFLT": {
 "industry": "Asset Management",
@@ -31827,12 +31827,12 @@
 "ts": 1794450378.4253597
 },
 "XPO": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Trucking",
+"market_cap": 22433787904,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "XPO, Inc.",
+"ts": 1798248656.562848
 },
 "XPOF": {
 "industry": "Leisure",
@@ -31852,11 +31852,11 @@
 },
 "XPRO": {
 "industry": "Oil & Gas Equipment & Services",
-"market_cap": 1467843328,
+"market_cap": 1202893696,
 "misses": 0,
 "sector": "Energy",
 "short_name": "Expro Ltd",
-"ts": 1794282292.5889332
+"ts": 1798248633.038287
 },
 "XRAY": {
 "industry": "Medical Instruments & Supplies",
@@ -31931,12 +31931,12 @@
 "ts": 1797555358.5962505
 },
 "YARW": {
-"industry": "",
-"market_cap": 0,
-"misses": 1,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Biotechnology",
+"market_cap": 209937520,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Yarrow Bioscience, Inc.",
+"ts": 1798248633.0636816
 },
 "YDES": {
 "industry": "Biotechnology",
@@ -31955,12 +31955,12 @@
 "ts": 1793675110.429002
 },
 "YETI": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Leisure",
+"market_cap": 2349948672,
+"misses": 0,
+"sector": "Consumer Cyclical",
+"short_name": "YETI Holdings, Inc.",
+"ts": 1798248633.0938172
 },
 "YEXT": {
 "industry": "Software - Infrastructure",
@@ -32051,12 +32051,12 @@
 "ts": 1798162544.6429849
 },
 "ZBH": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162544.6429849
+"industry": "Medical Devices",
+"market_cap": 20180142080,
+"misses": 0,
+"sector": "Healthcare",
+"short_name": "Zimmer Biomet Holdings, Inc.",
+"ts": 1798248656.7651274
 },
 "ZBIO": {
 "industry": "Biotechnology",
@@ -32107,12 +32107,12 @@
 "ts": 1794282317.6660607
 },
 "ZIM": {
-"industry": "",
-"market_cap": 0,
-"misses": 2,
-"sector": "",
-"short_name": "",
-"ts": 1798162469.1426413
+"industry": "Marine Shipping",
+"market_cap": 4021233664,
+"misses": 0,
+"sector": "Industrials",
+"short_name": "ZIM Integrated Shipping Service",
+"ts": 1798248633.1358438
 },
 "ZION": {
 "industry": "",
